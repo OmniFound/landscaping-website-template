@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: the title leads with the service and the place, then the name of the firm. Keep it under about 60 characters. -->
+  <title>Landscape gardeners in Wrenfield | Wrenfield Landscapes</title>
+
+  <!-- SEO: the description says what the firm does, where, since when, two prices and the first step. About 150 characters. -->
+  <meta name="description" content="Garden design and landscaping in Wrenfield, Gloucestershire, since 2011. Designs from £850 and patios from £3,500. Book a free first visit to your garden.">
+
+  <!-- SEO: one address for the home page, so links to it with tracking codes or without the final slash all count as one. -->
+  <link rel="canonical" href="https://wrenfieldlandscapes.example/">
+
+  <!-- SEO: lets Google and AI answers show the large photo and a full text snippet. -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+  <!-- Sharing cards for social and messaging apps. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wrenfield Landscapes">
+  <meta property="og:title" content="Landscape gardeners in Wrenfield | Wrenfield Landscapes">
+  <meta property="og:description" content="A garden design and build firm in Wrenfield, Gloucestershire, since 2011. Our own team designs, builds and looks after gardens within about 20 miles of the town.">
+  <meta property="og:url" content="https://wrenfieldlandscapes.example/">
+  <meta property="og:image" content="https://wrenfieldlandscapes.example/assets/img/hero-garden-1536.webp">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="A finished back garden in evening light, with a curved lawn, a sandstone terrace and an oak pergola beside a stone house">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- The browser bar takes the colour of the page behind the panels. -->
+  <meta name="theme-color" content="#E7E9DF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231F3A2C'/%3E%3Cpath d='M9 23.5C9 14.6 14.6 9 23.5 9c0 8.9-5.6 14.5-14.5 14.5z' fill='%23C8E06A'/%3E%3Cpath d='M7 25.5l11-11' fill='none' stroke='%231F3A2C' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Local: every phone number on the page is already a link, so phones are told not to guess at their own. -->
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Speed: the garden photo is the largest thing on the first screen, so the browser is told to fetch it first. -->
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+        imagesrcset="assets/img/hero-garden-768.avif 768w, assets/img/hero-garden-1536.avif 1536w"
+        imagesizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+
+  <!-- Speed: the fonts are files of this site, so no other server is asked. The main two are fetched early. font-display: swap shows text straight away in a fallback font. -->
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/bricolage-grotesque-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/figtree-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+
+  <!--
+    SEO: structured data. The home page is where a local firm describes itself: its name, address,
+    phone, opening hours, the towns it covers, who founded it and the services it sells. Every fact
+    matches what is visible on the page, and the name, address and phone are written the same way as
+    on the firm's Google Business Profile. There is no schema.org type for landscapers, so the firm is
+    a LocalBusiness and a HomeAndConstructionBusiness. For a real firm, add the postcode, the map
+    coordinates (geo) and a sameAs link to the Google Business Profile, and point logo at a real file.
+
+    There is no aggregateRating or review here on purpose. Google does not show stars for reviews
+    of a business that sit on that business's own website, so marking them up gains nothing.
+    The rating and the reviews stay on the page as plain text for people to read.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+        "@id": "https://wrenfieldlandscapes.example/#business",
+        "name": "Wrenfield Landscapes",
+        "url": "https://wrenfieldlandscapes.example/",
+        "image": "https://wrenfieldlandscapes.example/assets/img/hero-garden-1536.webp",
+        "logo": "https://wrenfieldlandscapes.example/assets/img/wrenfield-landscapes-logo.png",
+        "description": "Wrenfield Landscapes is a garden design and build firm in Wrenfield, Gloucestershire, that has designed, built and looked after gardens within about 20 miles of the town since 2011.",
+        "telephone": "+44 1632 960789",
+        "email": "hello@wrenfieldlandscapes.example",
+        "foundingDate": "2011",
+        "founder": [
+          { "@type": "Person", "name": "Nadia Brooks", "jobTitle": "Garden designer" },
+          { "@type": "Person", "name": "Owen Pryce", "jobTitle": "Landscaper" }
+        ],
+        "numberOfEmployees": { "@type": "QuantitativeValue", "value": 12 },
+        "priceRange": "£££",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "The Old Nursery, Mill Road",
+          "addressLocality": "Wrenfield",
+          "addressRegion": "Gloucestershire",
+          "addressCountry": "GB"
+        },
+        "areaServed": [
+          { "@type": "Place", "name": "Wrenfield" },
+          { "@type": "Place", "name": "Amberwell" },
+          { "@type": "Place", "name": "Netherstow" },
+          { "@type": "Place", "name": "Coldbrook Green" },
+          { "@type": "Place", "name": "Hayes Tilney" },
+          { "@type": "Place", "name": "Marlcombe" },
+          { "@type": "Place", "name": "Ashby Vale" },
+          { "@type": "Place", "name": "Kingsford St Mary" }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:00",
+            "closes": "13:00"
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Garden design and landscaping",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Garden design", "url": "https://wrenfieldlandscapes.example/garden-design" },
+              "priceSpecification": { "@type": "PriceSpecification", "minPrice": 850, "priceCurrency": "GBP", "description": "A garden design, credited in full if we build the garden" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Patios and paving", "url": "https://wrenfieldlandscapes.example/patios-and-paving" },
+              "priceSpecification": { "@type": "PriceSpecification", "minPrice": 3500, "priceCurrency": "GBP" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Planting", "url": "https://wrenfieldlandscapes.example/planting" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Lawns and turf", "url": "https://wrenfieldlandscapes.example/lawns-and-turf" },
+              "priceSpecification": { "@type": "PriceSpecification", "minPrice": 1200, "priceCurrency": "GBP" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Fencing and decking", "url": "https://wrenfieldlandscapes.example/fencing-and-decking" }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": { "@type": "Service", "name": "Garden maintenance", "url": "https://wrenfieldlandscapes.example/garden-maintenance" },
+              "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": 45, "priceCurrency": "GBP", "unitText": "hour" }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://wrenfieldlandscapes.example/#website",
+        "name": "Wrenfield Landscapes",
+        "url": "https://wrenfieldlandscapes.example/",
+        "inLanguage": "en-GB",
+        "publisher": { "@id": "https://wrenfieldlandscapes.example/#business" }
+      }
+    ]
+  }
+  </script>
+
+  <!--
+    SEO: the same five questions and answers that are visible lower down the page, word for word.
+    Google now shows these as a rich result for very few sites, but the data still tells search
+    engines and AI assistants exactly which answer belongs to which question.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://wrenfieldlandscapes.example/#questions",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does a new garden cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A full new garden usually costs £18,000 to £45,000 to design and build. The price depends mostly on the size of the garden, how much paving and walling it needs and the stone you choose. A design on its own costs from £850, and we take that off the build price if we build it. Our guide to what a new garden costs goes through each part of the price."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the garden design free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The first visit is free, and the design costs from £850, which we credit in full if we go on to build the garden. The design gives you scale drawings and a planting plan, and they are yours to keep whoever builds it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does a garden build take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most full gardens take four to eight weeks to build once the design is agreed. A patio or a new lawn on its own usually takes one to two weeks. Your written quote gives a start date and a finish date."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When is the best time of year to start?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Autumn is the best time to start, because the soil is still warm and damp, so new plants root in over winter and grow away in spring. We build patios, paths and fences all year round, so a design agreed in winter can be built by spring and planted as soon as the ground allows."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which areas do you cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We cover Wrenfield and the towns within about 20 miles of it: Amberwell, Netherstow, Coldbrook Green, Hayes Tilney, Marlcombe, Ashby Vale and Kingsford St Mary. If you live between them or just beyond, call 01632 960 789 and we will tell you straight away whether we can come."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to the main content</a>
+
+  <!-- Two shapes, drawn once and reused: a star for ratings and the leaf in the logo. -->
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="star" viewBox="0 0 20 20"><path d="M10 1.6l2.47 5.36 5.86.68-4.34 4 1.16 5.78L10 14.52l-5.15 2.9 1.16-5.78-4.34-4 5.86-.68z"/></symbol>
+    <symbol id="mark" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="16" style="fill: var(--mark-disc, #1F3A2C)"/>
+      <path d="M9 23.5C9 14.6 14.6 9 23.5 9c0 8.9-5.6 14.5-14.5 14.5z" style="fill: var(--mark-leaf, #C8E06A)"/>
+      <path d="M7 25.5l11-11" style="fill: none; stroke: var(--mark-disc, #1F3A2C); stroke-width: 1.7; stroke-linecap: round"/>
+    </symbol>
+  </svg>
+
+  <div class="page">
+    <!--
+      The navigation is a pill that floats at the top of the first panel. It sits before <main>
+      in the HTML, so screen readers and search engines meet it as the site header.
+    -->
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Wrenfield Landscapes home">
+        <svg class="logo__mark" width="32" height="32" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+        <span>Wrenfield Landscapes</span>
+      </a>
+
+      <!-- SEO: plain text links to the main sections of the site, in the HTML, on every page. -->
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="garden-design.html">Services</a></li>
+          <li><a href="our-gardens.html">Our gardens</a></li>
+          <li><a href="landscape-gardeners-amberwell.html">Areas</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <!-- Local: the phone number is text and a tel: link, the same on every page. -->
+        <a class="site-header__phone" href="tel:+441632960789">01632 960 789</a>
+        <a class="button button--small site-header__book" href="#visit">Book a free visit</a>
+        <!-- Without the script this link jumps to the same links in the footer. With it, it opens the menu. -->
+        <a class="menu-button" href="#footer-links" aria-controls="site-nav">Menu</a>
+      </div>
+    </header>
+
+    <main id="main" class="stack">
+      <!--
+        The first screen answers three questions: what do they do, where, and how do I start.
+        The heading sits in a solid card, never straight on the photo, so it reads on any picture.
+        Nothing on it moves or fades in, so the heading and the photo show as soon as they arrive.
+      -->
+      <section class="panel hero" aria-labelledby="hero-heading">
+        <!--
+          Images: real width and height on every image so nothing jumps while loading, AVIF first,
+          then WebP, and alt text that says what is in the picture. This one loads straight away
+          (fetchpriority="high"). Every image below it waits until it is near the screen.
+        -->
+        <picture class="hero__photo">
+          <source type="image/avif" srcset="assets/img/hero-garden-768.avif 768w, assets/img/hero-garden-1536.avif 1536w" sizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+          <source type="image/webp" srcset="assets/img/hero-garden-768.webp 768w, assets/img/hero-garden-1536.webp 1536w" sizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+          <img src="assets/img/hero-garden-1536.webp" width="1536" height="1024" alt="A finished back garden in evening light: a curved lawn, a sandstone terrace with a table under an oak pergola, silver birches and borders of lavender and alliums beside a stone house" fetchpriority="high" decoding="async">
+        </picture>
+
+        <div class="hero__cards">
+          <div class="hero__card">
+            <!-- SEO: one H1, and it names the service and the place people search for. -->
+            <h1 class="h1" id="hero-heading">Garden design and landscaping in Wrenfield, Gloucestershire</h1>
+
+            <!-- SEO: the first sentence on the site says who the firm is, where, what it does, how far it travels and since when. AI answers lift this line. -->
+            <p class="hero__lead">Wrenfield Landscapes is a garden design and build firm in Wrenfield, Gloucestershire, that has designed, built and looked after gardens within about 20 miles of the town since 2011.</p>
+
+            <!-- SEO: two real links, each with words that say where it goes. -->
+            <p class="actions">
+              <a class="button" href="#visit">Book a free visit</a>
+              <a class="button button--line" href="our-gardens.html">See our gardens</a>
+            </p>
+
+            <!-- SEO: the proof a search engine or an AI answer can quote, as plain text beside the heading. -->
+            <ul class="proof" role="list">
+              <li>
+                <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+                <a href="#reviews">4.9 from 186 Google reviews</a>
+              </li>
+              <li>400+ gardens since 2011</li>
+            </ul>
+          </div>
+
+          <div class="card card--green hero__fact">
+            <p class="hero__fact-title">Designed and built by our own team</p>
+            <p>Our 12 designers, landscapers and gardeners are all employed by us, so the people who draw your garden work beside the people who build it.</p>
+          </div>
+        </div>
+      </section>
+
+      <!--
+        SEO: the six services, each one a link with the name of the service as the link text.
+        These links tell search engines which pages are the main pages of the site.
+        Local: a "from" price where there is one. People search for prices, and so do AI assistants.
+      -->
+      <section class="panel" id="services" aria-labelledby="services-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="services-heading">What we design, build and look after</h2>
+          <p>Six kinds of work cover nearly every garden we take on. Each has its own page with what is involved and what it usually costs.</p>
+        </div>
+
+        <ul class="bento services" role="list">
+          <li class="card card--photo card--link service service--design">
+            <picture>
+              <source type="image/avif" srcset="assets/img/service-design-768.avif 768w, assets/img/service-design-1536.avif 1536w" sizes="(min-width: 1100px) 46vw, (min-width: 700px) 92vw, 100vw">
+              <source type="image/webp" srcset="assets/img/service-design-768.webp 768w, assets/img/service-design-1536.webp 1536w" sizes="(min-width: 1100px) 46vw, (min-width: 700px) 92vw, 100vw">
+              <img src="assets/img/service-design-1536.webp" width="1536" height="1024" alt="A garden designer drawing a scale plan of a garden in pencil on tracing paper, with a ruler, a cup of tea and sprigs of lavender on the table" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__label">
+              <h3 class="h3"><a class="card__link" href="garden-design.html">Garden design</a></h3>
+              <p>A measured survey, scale drawings and a planting plan for the whole garden.</p>
+              <p class="price">From £850, credited if we build it</p>
+            </div>
+          </li>
+
+          <li class="card card--photo card--link service service--planting">
+            <picture>
+              <source type="image/avif" srcset="assets/img/planting-tall-640.avif 640w, assets/img/planting-tall-1024.avif 1024w" sizes="(min-width: 1100px) 24vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/planting-tall-640.webp 640w, assets/img/planting-tall-1024.webp 1024w" sizes="(min-width: 1100px) 24vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/planting-tall-1024.webp" width="1024" height="1536" alt="Tall ornamental grasses and perennials in a border, lit from behind by low sun" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__label">
+              <h3 class="h3"><a class="card__link" href="planting.html">Planting</a></h3>
+              <p>Borders, hedges and trees chosen for your soil, your light and the time you have.</p>
+            </div>
+          </li>
+
+          <li class="card card--photo card--link service service--patios">
+            <picture>
+              <source type="image/avif" srcset="assets/img/service-patios-768.avif 768w, assets/img/service-patios-1536.avif 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/service-patios-768.webp 768w, assets/img/service-patios-1536.webp 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/service-patios-1536.webp" width="1536" height="1024" alt="Gloved hands tapping a sandstone paving slab into its mortar bed with a rubber mallet, with a spirit level on the slabs already laid" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__label">
+              <h3 class="h3"><a class="card__link" href="patios-and-paving.html">Patios and paving</a></h3>
+              <p>Sandstone, porcelain or brick, laid on a proper base so it stays level.</p>
+              <p class="price">From £3,500</p>
+            </div>
+          </li>
+
+          <li class="card card--link service service--lawns">
+            <h3 class="h3"><a class="card__link" href="lawns-and-turf.html">Lawns and turf</a></h3>
+            <p>New turf on levelled, prepared ground, with clean edges that stay put.</p>
+            <p class="price service__price">From £1,200</p>
+          </li>
+
+          <li class="card card--link service service--fencing">
+            <h3 class="h3"><a class="card__link" href="fencing-and-decking.html">Fencing and decking</a></h3>
+            <p>Slatted fences, gates, decks and raised beds, built in timber that will last.</p>
+            <p class="price service__price">Fixed price after a free visit</p>
+          </li>
+
+          <li class="card card--green card--link service service--care">
+            <div class="service__text">
+              <h3 class="h3"><a class="card__link" href="garden-maintenance.html">Garden maintenance</a></h3>
+              <p>Regular visits to mow, prune, weed and feed, so the garden keeps the shape it was planted in. For gardens we built and gardens we did not.</p>
+              <p class="price service__price">From £45 an hour</p>
+            </div>
+            <picture class="service__photo">
+              <source type="image/avif" srcset="assets/img/service-maintenance-768.avif 768w, assets/img/service-maintenance-1536.avif 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/service-maintenance-768.webp 768w, assets/img/service-maintenance-1536.webp 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/service-maintenance-1536.webp" width="1536" height="1024" alt="A gardener clipping box balls with hand shears beside a gravel path, with a trug of clippings at his feet and a stone wall behind" loading="lazy" decoding="async">
+            </picture>
+          </li>
+        </ul>
+      </section>
+
+      <!--
+        Local: one real job from start to finish, with the town, the brief, the time on site and the
+        price band. It shows the work is real and local, and it answers "what would mine cost" for
+        a garden like this one.
+      -->
+      <section class="panel panel--tint" id="before-and-after" aria-labelledby="ba-heading">
+        <div class="bento ba">
+          <div class="card card--white ba__text">
+            <h2 class="h2" id="ba-heading">A long garden in Netherstow, before and after</h2>
+            <p>Behind a red-brick terrace: broken fences, cracked concrete and a path worn through long grass. The owners wanted somewhere to sit by the back door, a lawn the children could use and borders worth looking at from the kitchen.</p>
+            <dl class="facts ba__facts">
+              <div><dt>What we did</dt><dd>Sandstone terrace, levelled lawn, two deep borders and new slatted fences</dd></div>
+              <div><dt>On site</dt><dd>Five weeks</dd></div>
+              <div><dt>Cost</dt><dd>£18,000 to £22,000</dd></div>
+              <div><dt>Finished</dt><dd><time datetime="2026-06">June 2026</time></dd></div>
+            </dl>
+            <p class="ba__more"><a class="button button--line" href="our-gardens.html">See more of our gardens</a></p>
+          </div>
+
+          <figure class="card card--photo ba__photo ba__before">
+            <picture>
+              <source type="image/avif" srcset="assets/img/before-garden-768.avif 768w, assets/img/before-garden-1536.avif 1536w" sizes="(min-width: 1100px) 32vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/before-garden-768.webp 768w, assets/img/before-garden-1536.webp 1536w" sizes="(min-width: 1100px) 32vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/before-garden-1536.webp" width="1536" height="1024" alt="The Netherstow garden before the work: a long, narrow strip behind a red-brick terrace, with cracked concrete, long grass, a worn path and broken wooden fences" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="tag tag--on-photo">Before</figcaption>
+          </figure>
+
+          <figure class="card card--photo ba__photo ba__after">
+            <picture>
+              <source type="image/avif" srcset="assets/img/after-garden-768.avif 768w, assets/img/after-garden-1536.avif 1536w" sizes="(min-width: 1100px) 62vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/after-garden-768.webp 768w, assets/img/after-garden-1536.webp 1536w" sizes="(min-width: 1100px) 62vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/after-garden-1536.webp" width="1536" height="1024" alt="The same garden after: a sandstone terrace by the house, a lawn between two borders of lavender, alliums and white hydrangeas, a silver birch and new slatted timber fences" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="tag tag--green tag--on-photo">After</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!--
+        Local: finished gardens with the town and the month in words. Search engines get place names
+        tied to real work, and each card links to the full log of gardens.
+      -->
+      <section class="panel" id="gardens" aria-labelledby="gardens-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="gardens-heading">Recent gardens</h2>
+          <div>
+            <p>Three gardens we finished this year. Every garden we build goes into our log with the town, the month and what we did.</p>
+            <!-- SEO: a link with words that say where it goes, to the page with every garden. -->
+            <p class="panel__more"><a class="button button--line" href="our-gardens.html">See all our gardens</a></p>
+          </div>
+        </div>
+
+        <ul class="bento gardens" role="list">
+          <li class="card card--framed card--link garden garden--wide">
+            <picture class="card__photo">
+              <source type="image/avif" srcset="assets/img/project-family-768.avif 768w, assets/img/project-family-1536.avif 1536w" sizes="(min-width: 1100px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/project-family-768.webp 768w, assets/img/project-family-1536.webp 1536w" sizes="(min-width: 1100px) 46vw, 100vw">
+              <img src="assets/img/project-family-1536.webp" width="1536" height="1024" alt="A wide lawn in low sun under old oak trees, with meadow flowers along the edge, a wooden bench and a swing at the far end" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <h3 class="h3"><a class="card__link" href="our-gardens.html#ashby-vale-family-garden">A family garden in Ashby Vale</a></h3>
+              <p class="garden__when"><time datetime="2026-05">May 2026</time></p>
+              <p>A wide lawn under two old oaks, a strip of meadow along the edge and room for a swing. Built for children and a dog.</p>
+              <ul class="tags" role="list"><li class="tag">Lawn</li><li class="tag">Meadow</li><li class="tag">Ashby Vale</li></ul>
+            </div>
+          </li>
+
+          <li class="card card--framed card--link garden">
+            <picture class="card__photo">
+              <source type="image/avif" srcset="assets/img/project-courtyard-768.avif 768w, assets/img/project-courtyard-1536.avif 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/project-courtyard-768.webp 768w, assets/img/project-courtyard-1536.webp 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/project-courtyard-1536.webp" width="1536" height="1024" alt="A walled courtyard beside a stone cottage, paved in herringbone brick, with a small metal table and two chairs, box balls in pots, ferns and a red Japanese maple" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <h3 class="h3"><a class="card__link" href="our-gardens.html#kingsford-st-mary-courtyard">A courtyard in Kingsford St Mary</a></h3>
+              <p class="garden__when"><time datetime="2026-08">August 2026</time></p>
+              <p>Herringbone brick, a Japanese maple and shade planting in a walled space five metres across.</p>
+              <ul class="tags" role="list"><li class="tag">Courtyard</li><li class="tag">Brick paving</li></ul>
+            </div>
+          </li>
+
+          <li class="card card--framed card--link garden">
+            <picture class="card__photo">
+              <source type="image/avif" srcset="assets/img/project-modern-768.avif 768w, assets/img/project-modern-1536.avif 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/project-modern-768.webp 768w, assets/img/project-modern-1536.webp 1536w" sizes="(min-width: 1100px) 30vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/project-modern-1536.webp" width="1536" height="1024" alt="A pale porcelain terrace at dusk outside the glass doors of a new house, with white rendered raised beds of grasses lit from below and a multi-stem tree" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__body">
+              <h3 class="h3"><a class="card__link" href="our-gardens.html#marlcombe-new-build-garden">A new-build garden in Marlcombe</a></h3>
+              <p class="garden__when"><time datetime="2026-10">October 2026</time></p>
+              <p>A porcelain terrace level with the kitchen floor, rendered raised beds and grasses lit for the evening.</p>
+              <ul class="tags" role="list"><li class="tag">Porcelain</li><li class="tag">Lighting</li></ul>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <!--
+        SEO: how a project runs, as a numbered list in the order it happens. Search engines and AI
+        answers read an ordered list as a sequence, which is what "how does it work" questions need.
+      -->
+      <section class="panel panel--tint" id="how" aria-labelledby="how-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="how-heading">How a project runs</h2>
+          <p>Every garden we build goes through the same five steps. You know the price before any work starts, and we come back six months later to see how it has settled.</p>
+        </div>
+
+        <ol class="card card--white steps" role="list">
+          <li>
+            <h3 class="h3">A free first visit</h3>
+            <p>We walk round the garden with you, talk about how you use it and give you a rough budget before we leave.</p>
+            <p class="tag tag--green">Free</p>
+          </li>
+          <li>
+            <h3 class="h3">A design you can see</h3>
+            <p>Scale drawings and a planting plan, changed with you until they are right.</p>
+            <p class="tag">From £850</p>
+          </li>
+          <li>
+            <h3 class="h3">A fixed written quote</h3>
+            <p>One price for the whole build, line by line. It only changes if you change the plan.</p>
+            <p class="tag">Fixed price</p>
+          </li>
+          <li>
+            <h3 class="h3">The build, by our own team</h3>
+            <p>Our landscapers build it and your designer visits each week. Most gardens take four to eight weeks.</p>
+            <p class="tag">5-year guarantee</p>
+          </li>
+          <li>
+            <h3 class="h3">A check-up six months on</h3>
+            <p>We come back, see how the planting has settled and put right anything that needs it.</p>
+            <p class="tag tag--green">Free</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- SEO: the facts about the firm as short, quotable numbers. Each one is true and appears again in the about section and the structured data. -->
+      <section class="panel" id="numbers" aria-labelledby="numbers-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="numbers-heading">Fifteen years of gardens in and around Wrenfield</h2>
+          <p>The numbers behind the firm, as they stand in December 2026.</p>
+        </div>
+
+        <ul class="bento stats" role="list">
+          <li class="card card--green stat stat--lead">
+            <p class="stat__figure">400+</p>
+            <p>gardens designed and built since 2011, from courtyards five metres across to whole plots on the edge of the Cotswolds.</p>
+          </li>
+          <li class="card stat stat--rating">
+            <p class="stat__figure">4.9 <span class="stat__of">out of 5</span></p>
+            <p><span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span> from 186 Google reviews. <a href="#reviews">Read three of them</a></p>
+          </li>
+          <li class="card stat stat--team">
+            <p class="stat__figure">12</p>
+            <p>designers, landscapers and gardeners, all employed by us.</p>
+          </li>
+          <li class="card stat stat--year">
+            <p class="stat__figure">2011</p>
+            <p>the year Nadia Brooks and Owen Pryce started the firm.</p>
+          </li>
+          <li class="card stat stat--guarantee">
+            <p class="stat__figure">5 years</p>
+            <p>guarantee on patios, paths, walls and fences, and 12 months on plants.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!--
+        SEO: the Google rating and real quotes, with a name, a town, the job and the month, written
+        into the page. They are not marked up as review data: see the note beside the structured data.
+      -->
+      <section class="panel panel--tint" id="reviews" aria-labelledby="reviews-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="reviews-heading">4.9 out of 5 from 186 Google reviews</h2>
+          <div>
+            <p>Three of them are below, as they were written.</p>
+            <p class="panel__more"><a class="button button--line" href="reviews.html">Read more reviews</a></p>
+          </div>
+        </div>
+
+        <div class="bento reviews">
+          <figure class="card card--white quote quote--lead">
+            <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+            <blockquote><p>Nadia drew three versions before we settled on one, and Owen’s team built it in six weeks. The price on the quote was the price we paid. When they came back for the check-up they moved two shrubs that were struggling and would not take a penny for it.</p></blockquote>
+            <figcaption class="quote__who"><span class="quote__name">Claire H., Amberwell</span><span class="quote__job">Garden design and build. <time datetime="2026-09">September 2026</time>.</span></figcaption>
+          </figure>
+          <figure class="card card--white quote">
+            <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+            <blockquote><p>Our old patio had sunk at one end for years. They dug it out, laid a proper base and relaid it in sandstone in nine days, and swept up every evening.</p></blockquote>
+            <figcaption class="quote__who"><span class="quote__name">Martin D., Coldbrook Green</span><span class="quote__job">New patio. <time datetime="2026-07">July 2026</time>.</span></figcaption>
+          </figure>
+          <figure class="card card--white quote">
+            <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+            <blockquote><p>The same two gardeners come every fortnight. They know which plants are which and they ask before cutting anything back hard.</p></blockquote>
+            <figcaption class="quote__who"><span class="quote__name">Priya S., Marlcombe</span><span class="quote__job">Garden maintenance. <time datetime="2026-11">November 2026</time>.</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!--
+        Local: every town the firm covers, each one a link to its own area page. These links are how
+        the area pages get found. The footer repeats them in full ("Landscape gardeners in Amberwell"),
+        which is the phrase people type.
+      -->
+      <section class="panel" id="areas" aria-labelledby="areas-heading">
+        <div class="bento areas">
+          <div class="areas__text">
+            <h2 class="h2" id="areas-heading">Areas we cover</h2>
+            <p>We design and build gardens in Wrenfield and the towns within about 20 miles of The Old Nursery, our yard on Mill Road. Each town has its own page with gardens we have built there.</p>
+
+            <ul class="towns" role="list">
+              <li><a href="landscape-gardeners-amberwell.html">Amberwell <span>5 miles</span></a></li>
+              <li><a href="landscape-gardeners-marlcombe.html">Marlcombe <span>7 miles</span></a></li>
+              <li><a href="landscape-gardeners-netherstow.html">Netherstow <span>9 miles</span></a></li>
+              <li><a href="landscape-gardeners-coldbrook-green.html">Coldbrook Green <span>11 miles</span></a></li>
+              <li><a href="landscape-gardeners-hayes-tilney.html">Hayes Tilney <span>13 miles</span></a></li>
+              <li><a href="landscape-gardeners-ashby-vale.html">Ashby Vale <span>16 miles</span></a></li>
+              <li><a href="landscape-gardeners-kingsford-st-mary.html">Kingsford St Mary <span>19 miles</span></a></li>
+            </ul>
+
+            <p class="areas__call">Between two of them, or just outside the ring? Call <a href="tel:+441632960789">01632 960 789</a> and we will tell you straight away whether we can come.</p>
+          </div>
+
+          <!--
+            Speed: the map is drawn in the page as a small SVG, so there is no map script to load and
+            nothing from another company's server. It is a sketch of distances, not real geography.
+          -->
+          <figure class="card areas__map">
+            <svg class="map" viewBox="0 0 480 480" role="img" aria-labelledby="map-title map-desc">
+              <title id="map-title">Map of the area Wrenfield Landscapes covers</title>
+              <desc id="map-desc">A simple map with Wrenfield at the centre, a ring 10 miles out and a ring 20 miles out. Inside the outer ring are Amberwell, Marlcombe, Netherstow, Coldbrook Green, Hayes Tilney, Ashby Vale and Kingsford St Mary.</desc>
+              <circle class="map__ring" cx="240" cy="240" r="220"/>
+              <circle class="map__band" cx="240" cy="240" r="110"/>
+              <text class="map__scale" x="240" y="355" text-anchor="middle">10 miles</text>
+              <text class="map__scale" x="240" y="465" text-anchor="middle">20 miles</text>
+              <g class="map__town"><circle cx="268" cy="192" r="6"/><text x="280" y="198">Amberwell</text></g>
+              <g class="map__town"><circle cx="164" cy="253" r="6"/><text x="152" y="259" text-anchor="end">Marlcombe</text></g>
+              <g class="map__town"><circle cx="191" cy="326" r="6"/><text x="179" y="332" text-anchor="end">Netherstow</text></g>
+              <g class="map__town"><circle cx="354" cy="281" r="6"/><text x="354" y="312" text-anchor="middle">Coldbrook Green</text></g>
+              <g class="map__town"><circle cx="139" cy="139" r="6"/><text x="139" y="122" text-anchor="middle">Hayes Tilney</text></g>
+              <g class="map__town"><circle cx="328" cy="392" r="6"/><text x="340" y="398">Ashby Vale</text></g>
+              <g class="map__town"><circle cx="222" cy="32" r="6"/><text x="234" y="38">Kingsford St Mary</text></g>
+              <g class="map__home"><circle cx="240" cy="240" r="11"/><text x="240" y="280" text-anchor="middle">Wrenfield</text></g>
+            </svg>
+            <figcaption>The rings are 10 and 20 miles from The Old Nursery in Wrenfield.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!--
+        Local: the visit form, and beside it the address, opening hours, phone number and email as real
+        text. They match the structured data at the top of the page, and should match everywhere else
+        the firm is listed, starting with its Google Business Profile.
+      -->
+      <section class="panel panel--green" id="visit" aria-labelledby="visit-heading">
+        <div class="bento visit">
+          <div class="visit__text">
+            <h2 class="h2" id="visit-heading">Book a free first visit</h2>
+            <p class="visit__lead">Tell us a little about your garden. We ring you back within one working day to book a time to come and look, with no charge and nothing to sign.</p>
+
+            <div class="contact">
+              <p class="contact__label">Call us</p>
+              <p><a class="phone" href="tel:+441632960789">01632 960 789</a></p>
+              <dl class="facts contact__facts">
+                <div><dt>Email</dt><dd><a href="mailto:hello@wrenfieldlandscapes.example">hello@wrenfieldlandscapes.example</a></dd></div>
+                <div><dt>Address</dt><dd><address>Wrenfield Landscapes<br>The Old Nursery, Mill Road<br>Wrenfield, Gloucestershire</address></dd></div>
+              </dl>
+              <table class="hours">
+                <caption>Opening hours</caption>
+                <tbody>
+                  <tr><th scope="row">Monday to Friday</th><td>8am to 5.30pm</td></tr>
+                  <tr><th scope="row">Saturday</th><td>9am to 1pm</td></tr>
+                  <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Every field has a real label, and the right keyboard and autofill on a phone. Point the action at your own form handler. -->
+          <form class="card card--white form visit__form" action="#" method="post">
+            <div class="field">
+              <label for="visit-name">Your name</label>
+              <input id="visit-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="visit-phone">Phone number</label>
+              <input id="visit-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+            </div>
+            <div class="field">
+              <label for="visit-email">Email</label>
+              <input id="visit-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false">
+            </div>
+            <div class="field">
+              <label for="visit-postcode">Postcode</label>
+              <input id="visit-postcode" name="postcode" type="text" autocomplete="postal-code" autocapitalize="characters" required>
+            </div>
+            <div class="field">
+              <label for="visit-service">What you need</label>
+              <select id="visit-service" name="service" required>
+                <option value="">Choose one</option>
+                <option>Garden design</option>
+                <option>Patios and paving</option>
+                <option>Planting</option>
+                <option>Lawns and turf</option>
+                <option>Fencing and decking</option>
+                <option>Garden maintenance</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="visit-budget">Rough budget</label>
+              <select id="visit-budget" name="budget">
+                <option value="">Choose one</option>
+                <option>Under £5,000</option>
+                <option>£5,000 to £15,000</option>
+                <option>£15,000 to £30,000</option>
+                <option>£30,000 to £45,000</option>
+                <option>Over £45,000</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field field--wide">
+              <label for="visit-message">About your garden <span class="field__hint">You can leave this blank</span></label>
+              <textarea id="visit-message" name="message" rows="4"></textarea>
+            </div>
+            <div class="form__end">
+              <button class="button" type="submit">Book my free visit</button>
+              <p class="form__note">We use your details only to reply about your garden. <a href="privacy.html">Read our privacy notice</a></p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!--
+        SEO: who the firm is, in full sentences, then the same facts as a list.
+        When someone asks a search engine or an AI assistant about the firm, this is the passage it draws on.
+      -->
+      <section class="panel" id="about" aria-labelledby="about-heading">
+        <div class="bento about">
+          <figure class="card card--photo about__photo">
+            <picture>
+              <source type="image/avif" srcset="assets/img/team-hands-768.avif 768w, assets/img/team-hands-1536.avif 1536w" sizes="(min-width: 1100px) 34vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/team-hands-768.webp 768w, assets/img/team-hands-1536.webp 1536w" sizes="(min-width: 1100px) 34vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/team-hands-1536.webp" width="1536" height="1024" alt="A gardener’s cupped hands holding a young plant with its root ball of soil, ready to go into the ground" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+
+          <div class="about__text">
+            <h2 class="h2" id="about-heading">About Wrenfield Landscapes</h2>
+            <p class="lead">Wrenfield Landscapes is a garden design and build firm based at The Old Nursery on Mill Road in Wrenfield, Gloucestershire. Nadia Brooks, a garden designer, and Owen Pryce, a landscaper, started it in 2011 and still run it together.</p>
+            <p>There are 12 of us: designers, landscapers and gardeners, all employed by the firm. We design gardens, build them, plant them and look after them, from a single patio or lawn to a whole garden with paving, walls, fencing, decking and borders. Since 2011 we have built more than 400 gardens in Wrenfield and the towns within about 20 miles.</p>
+            <!-- SEO: a link in the body copy to the page about the firm, with words that say where it goes. -->
+            <p class="about__more"><a class="button button--line" href="about.html">Read more about us</a></p>
+          </div>
+
+          <div class="card about__facts">
+            <h3 class="about__facts-title">Key facts</h3>
+            <dl class="facts facts--stack">
+              <div><dt>Founded</dt><dd>2011, by Nadia Brooks and Owen Pryce</dd></div>
+              <div><dt>Team</dt><dd>12 designers, landscapers and gardeners, all employed</dd></div>
+              <div><dt>Based at</dt><dd>The Old Nursery, Mill Road, Wrenfield, Gloucestershire</dd></div>
+              <div><dt>Area</dt><dd>Wrenfield and the towns within about 20 miles</dd></div>
+              <div><dt>Gardens built</dt><dd>More than 400 since 2011</dd></div>
+              <div><dt>Guarantee</dt><dd>5 years on hard landscaping, 12 months on plants</dd></div>
+              <div><dt>Insurance</dt><dd>£5 million public liability</dd></div>
+              <div><dt>Reviews</dt><dd>4.9 out of 5 from 186 Google reviews</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!--
+        SEO: the questions people ask before they call, each answered in its first sentence.
+        Native <details>, so the text is in the HTML whether or not it is open. Matches the FAQ data above.
+      -->
+      <section class="panel panel--tint" id="questions" aria-labelledby="faq-heading">
+        <div class="bento faq">
+          <div class="faq__head">
+            <h2 class="h2" id="faq-heading">Questions people ask us</h2>
+            <p>If yours is not here, call <a href="tel:+441632960789">01632 960 789</a> and ask. Nadia or Owen will answer it.</p>
+          </div>
+
+          <div class="faq__list">
+            <details class="qa" open>
+              <summary><h3>How much does a new garden cost?</h3><span class="qa__icon" aria-hidden="true"></span></summary>
+              <div class="qa__body">
+                <p>A full new garden usually costs £18,000 to £45,000 to design and build. The price depends mostly on the size of the garden, how much paving and walling it needs and the stone you choose. A design on its own costs from £850, and we take that off the build price if we build it. Our <a href="how-much-does-a-new-garden-cost.html">guide to what a new garden costs</a> goes through each part of the price.</p>
+              </div>
+            </details>
+            <details class="qa">
+              <summary><h3>Is the garden design free?</h3><span class="qa__icon" aria-hidden="true"></span></summary>
+              <div class="qa__body">
+                <p>The first visit is free, and the design costs from £850, which we credit in full if we go on to build the garden. The design gives you scale drawings and a planting plan, and they are yours to keep whoever builds it.</p>
+              </div>
+            </details>
+            <details class="qa">
+              <summary><h3>How long does a garden build take?</h3><span class="qa__icon" aria-hidden="true"></span></summary>
+              <div class="qa__body">
+                <p>Most full gardens take four to eight weeks to build once the design is agreed. A patio or a new lawn on its own usually takes one to two weeks. Your written quote gives a start date and a finish date.</p>
+              </div>
+            </details>
+            <details class="qa">
+              <summary><h3>When is the best time of year to start?</h3><span class="qa__icon" aria-hidden="true"></span></summary>
+              <div class="qa__body">
+                <p>Autumn is the best time to start, because the soil is still warm and damp, so new plants root in over winter and grow away in spring. We build patios, paths and fences all year round, so a design agreed in winter can be built by spring and planted as soon as the ground allows.</p>
+              </div>
+            </details>
+            <details class="qa">
+              <summary><h3>Which areas do you cover?</h3><span class="qa__icon" aria-hidden="true"></span></summary>
+              <div class="qa__body">
+                <p>We cover Wrenfield and the towns within about 20 miles of it: Amberwell, Netherstow, Coldbrook Green, Hayes Tilney, Marlcombe, Ashby Vale and Kingsford St Mary. If you live between them or just beyond, call <a href="tel:+441632960789">01632 960 789</a> and we will tell you straight away whether we can come.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Local: the name, address and phone number again as text, the same on every page, with links to every service and every town. -->
+    <footer class="panel panel--green footer" id="footer">
+      <div class="footer__top">
+        <div class="footer__firm">
+          <a class="logo footer__logo" href="index.html" aria-label="Wrenfield Landscapes home">
+            <svg class="logo__mark" width="32" height="32" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+            <span>Wrenfield Landscapes</span>
+          </a>
+          <p class="footer__about">Garden design and landscaping in Wrenfield, Gloucestershire, since 2011.</p>
+          <address>The Old Nursery, Mill Road<br>Wrenfield, Gloucestershire</address>
+          <p><a class="footer__phone" href="tel:+441632960789">01632 960 789</a></p>
+          <p><a href="mailto:hello@wrenfieldlandscapes.example">hello@wrenfieldlandscapes.example</a></p>
+          <p class="footer__hours">Monday to Friday, 8am to 5.30pm. Saturday, 9am to 1pm.</p>
+        </div>
+
+        <div class="footer__links" id="footer-links">
+          <nav aria-label="Garden services">
+            <h2>Garden services</h2>
+            <ul role="list">
+              <li><a href="garden-design.html">Garden design</a></li>
+              <li><a href="patios-and-paving.html">Patios and paving</a></li>
+              <li><a href="planting.html">Planting</a></li>
+              <li><a href="lawns-and-turf.html">Lawns and turf</a></li>
+              <li><a href="fencing-and-decking.html">Fencing and decking</a></li>
+              <li><a href="garden-maintenance.html">Garden maintenance</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Areas we cover">
+            <h2>Areas we cover</h2>
+            <ul role="list">
+              <li><a href="landscape-gardeners-amberwell.html">Landscape gardeners in Amberwell</a></li>
+              <li><a href="landscape-gardeners-netherstow.html">Landscape gardeners in Netherstow</a></li>
+              <li><a href="landscape-gardeners-coldbrook-green.html">Landscape gardeners in Coldbrook Green</a></li>
+              <li><a href="landscape-gardeners-hayes-tilney.html">Landscape gardeners in Hayes Tilney</a></li>
+              <li><a href="landscape-gardeners-marlcombe.html">Landscape gardeners in Marlcombe</a></li>
+              <li><a href="landscape-gardeners-ashby-vale.html">Landscape gardeners in Ashby Vale</a></li>
+              <li><a href="landscape-gardeners-kingsford-st-mary.html">Landscape gardeners in Kingsford St Mary</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <p>© 2026 Wrenfield Landscapes. Garden designers and landscapers in Wrenfield, Gloucestershire.</p>
+        <ul role="list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Local: on a phone, calling and booking a visit stay one tap away at the bottom of the screen. -->
+  <div class="callbar sticky-buy">
+    <a class="button button--paper" href="tel:+441632960789">Call <span class="visually-hidden">01632 960 789</span></a>
+    <a class="button" href="#visit">Book a visit</a>
+  </div>
+
+  <!-- Speed: one small script, loaded after the page has been read. The page works without it. -->
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

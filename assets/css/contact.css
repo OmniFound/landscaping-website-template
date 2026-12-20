@@ -1,0 +1,186 @@
+/* ==========================================================================
+   Contact page. Loads after site.css, and holds only what this page needs:
+   where each card sits in each bento grid, at each screen width.
+
+   1. First panel: the ways to get in touch   2. The visit form
+   3. What happens next   4. Finding the yard   5. Areas   6. Questions
+   7. Middle screens   8. Phones
+   ========================================================================== */
+
+/* 1. First panel ---------------------------------------------------------- */
+
+/* No photo here: the heading, one line on how fast we reply, then the contact cards. */
+.reach__head { display: flex; flex-direction: column; gap: 0.9rem; max-width: 50rem; margin-bottom: clamp(1.6rem, 1.1rem + 1.6vw, 2.6rem); }
+.reach__lead { max-width: 46em; font-size: 1.14em; line-height: 1.5; color: var(--ink-soft); }
+
+/* Five cards: the phone number largest, the main action tall and green on the right. */
+.way--phone   { grid-column: 1 / 6;   grid-row: 1; }
+.way--email   { grid-column: 6 / 10;  grid-row: 1; }
+.way--book    { grid-column: 10 / 13; grid-row: 1 / 3; }
+.way--address { grid-column: 1 / 5;   grid-row: 2; }
+.way--hours   { grid-column: 5 / 10;  grid-row: 2; }
+
+.way { gap: 0.75rem; min-height: 12.5rem; }
+.way__label { font-family: var(--font-head); font-size: 1.15rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; }
+.way__note { max-width: 30em; margin-top: auto; padding-top: 0.4rem; font-size: 0.96rem; color: var(--ink-soft); }
+.way__note a { color: var(--ink); font-weight: 600; white-space: nowrap; }
+
+.way__phone { font-size: clamp(2.3rem, 1.5rem + 2.3vw, 3.5rem); letter-spacing: -0.03em; }
+/* The address breaks after the @ if it must, never in the middle of a word. */
+.way__email { font-family: var(--font-head); font-size: clamp(1.1rem, 1rem + 0.3vw, 1.3rem); font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; text-decoration: none; }
+.way__email:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.way__address { font-family: var(--font-head); font-size: clamp(1.1rem, 1rem + 0.35vw, 1.3rem); font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; }
+.way--hours .hours { margin-top: auto; }
+.way--hours .hours th, .way--hours .hours td { padding-block: 0.6rem; }
+
+.way--book { gap: 0.9rem; }
+.way__title { font-family: var(--font-head); font-size: clamp(1.4rem, 1.2rem + 0.65vw, 1.85rem); font-weight: 650; line-height: 1.12; letter-spacing: -0.018em; color: var(--leaf); }
+.way--book p:not(.way__action) { color: var(--on-green-soft); }
+.way__proof { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: auto; padding-top: 0.9rem; border-top: 1px solid var(--line-on-green); font-size: 0.95rem; font-weight: 500; }
+.way--book .way__proof { color: var(--on-green); }
+.way__action { padding-top: 0.2rem; }
+.way__action .button { width: 100%; }
+
+/* 2. The visit form ------------------------------------------------------- */
+
+/* A few words and a short list on the left, the form in a warm white card on the right. */
+.booking__text { grid-column: 1 / 5; display: flex; flex-direction: column; gap: 1.1rem; padding-right: clamp(0rem, 2vw, 2rem); }
+.booking__lead { max-width: 30em; color: var(--ink-soft); }
+.booking__tips { gap: 0.7rem; margin-top: 0.3rem; }
+.booking__tips-title { font-family: var(--font-head); font-size: 1.15rem; font-weight: 600; line-height: 1.2; }
+.booking__tips li { position: relative; padding: 0.6rem 0 0.6rem 1.5rem; border-top: 1px solid var(--line); line-height: 1.45; }
+.booking__tips li:last-child { padding-bottom: 0; }
+.booking__tips li::before { content: ""; position: absolute; top: 1.08rem; left: 0.15rem; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--leaf); box-shadow: 0 0 0 2px var(--green); }
+.booking__call { color: var(--ink-soft); }
+.booking__call a { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.booking__form { grid-column: 5 / 13; align-self: start; }
+
+/* 3. What happens next ---------------------------------------------------- */
+
+/* The photo of a first visit on the left, the four steps in two rows of two on the right. */
+.next__photo { grid-column: 1 / 6; min-height: 26rem; }
+.next__photo img { object-position: 50% 45%; }
+.next__steps { grid-column: 6 / 13; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); counter-reset: step; }
+.next__step { gap: 0.55rem; counter-increment: step; }
+/* The number of each step, in the same green circle as the steps on the home page. */
+.next__step::before {
+  content: counter(step);
+  display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin-bottom: 0.55rem;
+  border-radius: 50%;
+  background: var(--green); color: var(--leaf);
+  font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; line-height: 1;
+}
+.next__step p:not(.tag) { margin-bottom: 0.5rem; color: var(--ink-soft); }
+.next__step .tag { margin-top: auto; }
+
+/* 4. Finding the yard ----------------------------------------------------- */
+
+/* The words, the drawing and the photo side by side. */
+.find__text { grid-column: 1 / 5; align-self: center; display: flex; flex-direction: column; gap: 1.1rem; padding-right: clamp(0rem, 1.5vw, 1.5rem); }
+.find__text > p { max-width: var(--measure); color: var(--ink-soft); }
+.find__text a { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.find__address { padding: 0.9rem 0; border-block: 1px solid var(--line); font-weight: 600; line-height: 1.5; }
+.find__map { grid-column: 5 / 9; align-items: center; justify-content: center; gap: 0.75rem; padding: 1.1rem 1.1rem 1.2rem; }
+.find__map figcaption { font-size: 0.9rem; color: var(--ink-soft); text-align: center; text-wrap: balance; }
+.find__photo { grid-column: 9 / 13; min-height: 24rem; }
+.find__photo img { object-position: 40% 50%; }
+
+/*
+  The street drawing uses the same parts as the area map on the home page: a dotted edge,
+  green dots, and the yard in new-leaf green. The roads are warm white on the tint.
+*/
+.street-map .street-map__area { fill: var(--tint); stroke: var(--green); stroke-width: 1.5; stroke-dasharray: 0.1 7; stroke-linecap: round; }
+.street-map__plot { fill: rgba(200, 224, 106, 0.42); stroke: rgba(31, 58, 44, 0.32); stroke-width: 1.5; }
+.street-map__edge { fill: none; stroke: rgba(31, 58, 44, 0.22); stroke-width: 24; }
+.street-map__road { fill: none; stroke: var(--paper); stroke-width: 18; }
+.street-map__bend { stroke-linecap: round; }
+.street-map__square { fill: var(--paper); stroke: rgba(31, 58, 44, 0.38); stroke-width: 1.5; }
+.street-map text { stroke: var(--tint); }
+.street-map__label { font-size: 18px; font-weight: 600; }
+.street-map__street { font-size: 16px; font-weight: 500; fill: var(--ink-soft) !important; }
+.street-map .map__town text { font-size: 19px; }
+.street-map .map__home text { font-size: 24px; }
+.street-map .map__scale { font-size: 15px; }
+
+/* 5. Areas ---------------------------------------------------------------- */
+
+.coverage__text { grid-column: 1 / 5; display: flex; flex-direction: column; gap: 1rem; padding-right: 1rem; }
+.coverage__text p { max-width: 30em; color: var(--ink-soft); }
+.coverage__towns { grid-column: 5 / 13; align-self: center; }
+
+/* 6. Questions ------------------------------------------------------------ */
+
+/* All three open on the page: the question on the left of each card, the answer on the right. */
+.faqs { display: grid; gap: 8px; }
+.faq { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; gap: 0.6rem clamp(1.5rem, 4vw, 4.5rem); padding: clamp(1.3rem, 1rem + 1vw, 2rem); }
+.faq p { max-width: var(--measure); color: var(--ink-soft); }
+.faq a { color: var(--ink); font-weight: 600; overflow-wrap: anywhere; }
+
+/* 7. Middle screens ------------------------------------------------------- */
+
+@media (max-width: 1099px) {
+  .bento { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+  .way--phone   { grid-column: 1 / 4; grid-row: 1; }
+  .way--email   { grid-column: 4 / 7; grid-row: 1; }
+  .way--address { grid-column: 1 / 4; grid-row: 2; }
+  .way--hours   { grid-column: 4 / 7; grid-row: 2; }
+  /* The green card runs across the foot, its words on the left and the button on the right. */
+  .way--book    { grid-column: 1 / -1; grid-row: 3; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 0.6rem 2rem; min-height: 0; }
+  .way--book .way__title { grid-column: 1; }
+  .way--book p:not(.way__action) { grid-column: 1; max-width: 38em; }
+  .way__action { grid-column: 2; grid-row: 1 / 3; padding-top: 0; }
+
+  .booking__text { grid-column: 1 / -1; padding-right: 0; }
+  .booking__tips { max-width: 40rem; }
+  .booking__form { grid-column: 1 / -1; }
+
+  .next__photo { grid-column: 1 / -1; min-height: 0; aspect-ratio: 16 / 9; }
+  .next__steps { grid-column: 1 / -1; }
+
+  .find__text  { grid-column: 1 / -1; padding-right: 0; }
+  .find__map   { grid-column: 1 / 4; }
+  .find__photo { grid-column: 4 / 7; min-height: 0; }
+
+  .coverage__text, .coverage__towns { grid-column: 1 / -1; }
+}
+
+@media (max-width: 899px) {
+  .faq { grid-template-columns: minmax(0, 1fr); }
+
+  /* The drawing gets the full width before its names get too small to read, the photo goes under it. */
+  .find__map   { grid-column: 1 / -1; }
+  .find__map .map { max-width: 30rem; }
+  .find__photo { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+}
+
+/* 8. Phones --------------------------------------------------------------- */
+
+@media (max-width: 699px) {
+  /* Every bento turns into one column, in the order of the HTML. */
+  .bento, .next__steps { grid-template-columns: minmax(0, 1fr); }
+  .bento > *, .bento > .card { grid-column: 1 / -1; grid-row: auto; }
+
+  .way { min-height: 0; }
+  .way--book { display: flex; align-items: stretch; }
+  .way__action { padding-top: 0.3rem; }
+
+  .booking__tips { padding: 1.1rem 1.2rem 1.2rem; }
+
+  .next__photo { aspect-ratio: 4 / 3; }
+
+  .find__photo { aspect-ratio: 4 / 3; }
+  .find__map { padding: 0.75rem 0.6rem 0.9rem; }
+  /* The drawing is smaller on a phone, so its names are set larger to stay readable. */
+  .street-map__label { font-size: 20px; }
+  .street-map__street { font-size: 18px; }
+  .street-map .map__town text { font-size: 22px; }
+  .street-map .map__home text { font-size: 25px; }
+  .street-map .map__scale { font-size: 17px; }
+
+  /*
+    The small links at the foot of the footer keep their gaps on a phone. site.css sets every
+    footer list to gap: 0 at this width, which runs these five together; this puts their gap back.
+  */
+  .footer__legal ul { gap: 0.2rem 1.3rem; }
+}

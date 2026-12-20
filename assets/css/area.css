@@ -1,0 +1,223 @@
+/* ==========================================================================
+   Area page (Amberwell). Loads after site.css, and holds only what this
+   page needs: where each card sits in each bento grid, at each width, and
+   the two small drawings (the soil layers and the map of the two towns).
+
+   1. First screen   2. Gardens in Amberwell   3. Amberwell gardens
+   4. Review   5. Services   6. Five miles from our yard   7. Questions
+   8. Book a visit   9. Middle screens   10. Phones
+   ========================================================================== */
+
+/* 1. First screen --------------------------------------------------------- */
+
+/* The photo panel fills the first screen, as on the home page. The house and its bay window stay in view on the right. */
+.hero { min-height: clamp(36rem, calc(100svh - var(--inset) * 2), 60rem); }
+.hero__photo img { object-position: 74% 42%; }
+.hero__card { width: min(46rem, 57%); gap: 1.05rem; }
+.hero__card .breadcrumb { margin-bottom: 0.1rem; }
+
+/* The second card on the photo: how far, how long, and no travel charge. */
+.hero__travel { flex: 0 1 20rem; gap: 0.45rem; padding: 1.4rem 1.5rem 1.5rem; }
+.hero__travel-title { font-family: var(--font-head); font-size: 1.35rem; font-weight: 650; line-height: 1.15; letter-spacing: -0.015em; color: var(--leaf); }
+.hero__travel p:not(.hero__travel-title) { font-size: 0.96rem; line-height: 1.5; color: var(--on-green-soft); }
+
+/* 2. Gardens in Amberwell ------------------------------------------------- */
+
+/* The garden from the first screen again, closer in on its border, beside two gardens told in words. */
+.project--lead { grid-column: 1 / 8; grid-row: 1 / 3; min-height: 33rem; align-items: flex-end; }
+.project--lead img { transform: scale(1.55); transform-origin: 0% 92%; }
+.project--lead .card__label { max-width: 27rem; }
+.project { gap: 0.5rem; }
+.project:not(.project--lead) { grid-column: 8 / 13; }
+.project p:not(.project__when) { color: var(--ink-soft); }
+.project__when { font-size: 0.92rem; color: var(--ink-soft); }
+.project .tags { margin-top: auto; padding-top: 0.9rem; }
+.project--lead .tags { padding-top: 0.45rem; }
+.card__label .tag:not(.tag--green) { background: var(--tint); }
+
+/* 3. What Amberwell gardens are usually like ------------------------------ */
+
+/* The passage and the soil card side by side, then three pieces of advice in three different cards. */
+.soil__text { grid-column: 1 / 7; grid-row: 1; display: flex; flex-direction: column; gap: 1.1rem; padding: 0.3rem clamp(0rem, 3vw, 3rem) 0.6rem 0; }
+.soil__text > p { max-width: var(--measure); }
+.soil__text > p:not(.lead) { color: var(--ink-soft); }
+.soil__facts { grid-column: 7 / 13; grid-row: 1; gap: 1.4rem; }
+.tip { gap: 0.6rem; }
+.tip p { max-width: 34em; color: var(--ink-soft); }
+.tip--drainage { grid-column: 1 / 6;  grid-row: 2; }
+.tip--lawns    { grid-column: 6 / 9;  grid-row: 2; }
+.tip--plants   { grid-column: 9 / 13; grid-row: 2; }
+.tip--plants p { color: var(--on-green-soft); }
+
+/* What is under an Amberwell lawn, as three bands. The grass is the leaf-green line on the top band. */
+.layers { display: grid; gap: 4px; }
+.layers__band {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.2rem 1rem;
+  padding: 0.75rem 1.05rem; border-radius: var(--r-inner);
+  font-size: 0.95rem; line-height: 1.3;
+}
+.layers__band--top { padding-top: 1.05rem; background: var(--green); color: var(--on-green); box-shadow: inset 0 6px 0 var(--leaf); }
+.layers__band--clay { padding-block: 1.6rem; background: var(--photo); }
+.layers__band--stone { background: transparent; border: 1.5px dashed rgba(24, 34, 27, 0.28); }
+.layers__name { font-weight: 700; }
+.layers figcaption { margin-top: 0.45rem; font-size: 0.88rem; color: var(--ink-soft); }
+.soil__list dd { font-weight: 600; }
+
+/* 4. A review from Amberwell ---------------------------------------------- */
+
+/* The review large on the left, a few words and a link beside it. */
+.local-review { align-items: center; }
+.local-review__quote { grid-column: 1 / 9; grid-row: 1; gap: 1.4rem; }
+.local-review__quote blockquote p { max-width: 30em; }
+.local-review__text { grid-column: 9 / 13; grid-row: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; padding-left: clamp(0rem, 2.5vw, 2.5rem); }
+.local-review__text p:not(:last-child) { color: var(--ink-soft); }
+
+/* 5. What we do in Amberwell ---------------------------------------------- */
+
+/* Six services, two rows, no two cards the same width side by side. Garden design leads, in green. */
+.local-service { gap: 0.55rem; min-height: 13.5rem; }
+.local-service p:not(.price) { max-width: 30em; color: var(--ink-soft); }
+.local-service__price { margin-top: auto; padding-top: 0.9rem; }
+.local-service--design   { grid-column: 1 / 6;  grid-row: 1; }
+.local-service--patios   { grid-column: 6 / 9;  grid-row: 1; }
+.local-service--planting { grid-column: 9 / 13; grid-row: 1; }
+.local-service--lawns    { grid-column: 1 / 5;  grid-row: 2; }
+.local-service--fencing  { grid-column: 5 / 8;  grid-row: 2; }
+.local-service--care     { grid-column: 8 / 13; grid-row: 2; }
+.local-service--design .h3 { font-size: clamp(1.4rem, 1.2rem + 0.7vw, 1.9rem); }
+.local-service--design p:not(.price) { color: var(--on-green-soft); }
+
+/* 6. Five miles from our yard --------------------------------------------- */
+
+/* The distance in words, the map, the yard itself, and the towns nearby along the foot. */
+.travel__text { grid-column: 1 / 5; grid-row: 1; display: flex; flex-direction: column; gap: 1rem; padding: 0.3rem clamp(0rem, 2vw, 2rem) 0.3rem 0; }
+.travel__text > p { color: var(--ink-soft); }
+.travel__facts { margin-top: 0.5rem; }
+.travel__map { grid-column: 5 / 9; grid-row: 1; align-items: center; justify-content: center; gap: 0.6rem; padding: 1.2rem; }
+.travel__map .map { max-width: 25rem; }
+.travel__map figcaption { font-size: 0.9rem; color: var(--ink-soft); text-align: center; }
+.travel__yard { grid-column: 9 / 13; grid-row: 1; min-height: 24rem; }
+.travel__yard img { object-position: 28% 50%; }
+.travel__yard-label { max-width: none; padding: 0.65rem 1rem; font-size: 0.95rem; font-weight: 600; line-height: 1.3; }
+.travel__nearby { grid-column: 1 / 13; grid-row: 2; display: grid; gap: 1rem; }
+.travel__nearby .towns a { background: var(--paper); }
+.travel__nearby .towns a:hover { background: var(--green); }
+
+/* The map of the two towns. It borrows the ring and the dots of the home page map. */
+.map__patch { fill: rgba(31, 58, 44, 0.07); }
+.map__route { fill: none; stroke: var(--green); stroke-width: 2.5; stroke-dasharray: 2 7; stroke-linecap: round; }
+.map__distance { font-family: var(--font-head) !important; font-size: 24px; font-weight: 700; }
+.map__time { font-size: 15px; font-weight: 500; fill: var(--ink-soft) !important; }
+.map__town--here circle { stroke: var(--paper); stroke-width: 3; }
+.map__town--here text { font-family: var(--font-head); font-size: 24px; font-weight: 700; }
+.map__north path { fill: var(--ink-soft); }
+.map__north text { font-size: 14px; font-weight: 700; fill: var(--ink-soft); }
+
+/* 7. Questions ------------------------------------------------------------ */
+
+.faq__head { grid-column: 1 / 5; display: flex; flex-direction: column; gap: 1rem; padding-right: 1rem; }
+.faq__head p { max-width: 26em; color: var(--ink-soft); }
+.faq__head a { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.faq__list { grid-column: 5 / 13; display: grid; gap: 8px; align-content: start; }
+
+/* 8. Book a visit --------------------------------------------------------- */
+
+/* The same layout as the home page: the words and the contact details on the green, the form in a warm white card. */
+.visit__text { grid-column: 1 / 6; display: flex; flex-direction: column; gap: 1.1rem; padding-right: clamp(0rem, 3vw, 3.5rem); }
+.visit__lead { max-width: 34em; color: var(--on-green-soft); }
+.visit .contact { margin-top: auto; padding-top: 1.2rem; }
+.visit__form { grid-column: 6 / 13; align-self: start; display: grid; }
+/* A short note under a field, tied to it with aria-describedby. */
+.field__note { font-size: 0.9rem; color: var(--ink-soft); }
+
+/* 9. Middle screens ------------------------------------------------------- */
+
+@media (max-width: 1099px) {
+  .hero__card { width: min(42rem, 62%); }
+
+  .bento { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+  .project--lead { grid-column: 1 / -1; grid-row: 1; min-height: 27rem; }
+  .project:not(.project--lead) { grid-column: span 3; grid-row: 2; }
+
+  .soil__text    { grid-column: 1 / -1; grid-row: 1; padding-right: 0; }
+  .soil__facts   { grid-column: 1 / -1; grid-row: 2; }
+  .tip--drainage { grid-column: 1 / 4;  grid-row: 3; }
+  .tip--lawns    { grid-column: 4 / 7;  grid-row: 3; }
+  .tip--plants   { grid-column: 1 / -1; grid-row: 4; }
+
+  .local-review__text  { grid-column: 1 / -1; grid-row: 1; padding-left: 0; }
+  .local-review__quote { grid-column: 1 / -1; grid-row: 2; }
+
+  .local-service:nth-child(n) { grid-column: span 3; grid-row: auto; }
+
+  .travel__text   { grid-column: 1 / -1; grid-row: 1; padding-right: 0; }
+  .travel__map    { grid-column: 1 / 4;  grid-row: 2; }
+  .travel__yard   { grid-column: 4 / 7;  grid-row: 2; min-height: 0; }
+  .travel__nearby { grid-column: 1 / -1; grid-row: 3; }
+
+  .faq__head, .faq__list { grid-column: 1 / -1; }
+
+  .visit__text { grid-column: 1 / -1; padding-right: 0; }
+  .visit .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 2.5rem; }
+  .visit .contact .hours { grid-column: 2; grid-row: 1 / 4; align-self: start; margin-top: 0; }
+  .visit__form { grid-column: 1 / -1; }
+}
+
+/* Between 900 and 1099 the heading card is narrow, so the two proof lines stack instead of wrapping half way. */
+@media (min-width: 900px) and (max-width: 1099px) {
+  .proof { flex-direction: column; align-items: flex-start; gap: 0.55rem; }
+  .proof li + li { padding-left: 0; border-left: 0; }
+}
+
+@media (max-width: 899px) {
+  .hero__cards { flex-direction: column; align-items: flex-start; }
+  .hero__card { width: min(40rem, 100%); }
+  .hero__travel { flex: none; width: min(24rem, 100%); }
+
+  /* On a narrow screen the form comes straight after the opening line, and the contact details follow it. */
+  .visit__text { display: contents; }
+  .visit__text > * { grid-column: 1 / -1; }
+  .visit__form { order: 1; margin-block: 0.6rem; }
+  .visit .contact { display: block; order: 2; margin-top: 0; padding-top: 0.6rem; }
+  .visit .contact .hours { margin-top: 1.6rem; }
+}
+
+/* 10. Phones -------------------------------------------------------------- */
+
+/*
+  On a phone the first panel turns warm white, as on the home page: the photo becomes a card at the
+  top with the navigation pill on it, and the heading card rides up over its bottom edge.
+*/
+@media (max-width: 699px) {
+  .hero { display: block; min-height: 0; background: var(--paper); }
+  .hero__photo { position: relative; z-index: auto; height: clamp(12rem, 34svh - 2rem, 17rem); overflow: hidden; border-radius: 0 0 var(--r-card) var(--r-card); }
+  .hero__photo img { object-position: 70% 45%; }
+  .hero__cards { position: relative; align-items: stretch; gap: var(--inset); margin-top: -3.25rem; padding: 0 var(--inset) var(--inset); }
+  .hero__card { width: auto; gap: 0.95rem; padding: 1.2rem 1.2rem 1.35rem; }
+  .hero__lead { font-size: 1.02em; }
+  .hero__card .actions .button { flex: 1 1 auto; padding-inline: 1rem; }
+  .proof { flex-direction: column; align-items: flex-start; gap: 0.55rem; }
+  .proof li + li { padding-left: 0; border-left: 0; }
+  .hero__travel { width: auto; }
+
+  /* Every bento turns into one column, in the order of the HTML. */
+  .bento { grid-template-columns: minmax(0, 1fr); }
+  .bento > *, .local-service:nth-child(n), .project:not(.project--lead) { grid-column: 1 / -1; grid-row: auto; }
+
+  .project--lead { min-height: 30rem; align-items: stretch; }
+  .project--lead .card__label { max-width: none; }
+
+  .local-service { min-height: 0; }
+
+  .travel__map { padding: 1rem 0.75rem 1.1rem; }
+  .travel__yard { min-height: 0; aspect-ratio: 4 / 3; }
+
+  /* The map is drawn smaller on a phone, so its words are set larger to stay readable. */
+  .map__distance { font-size: 28px; }
+  .map__time { font-size: 18px; }
+  .map__town--here text { font-size: 28px; }
+
+  /* site.css takes the gap out of every footer list on a phone, which runs the legal links together. This puts it back. */
+  .footer__legal ul { gap: 0.2rem 1.3rem; }
+}

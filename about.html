@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: the title leads with the name of the firm, then what it is and since when. Keep it under about 60 characters. -->
+  <title>About Wrenfield Landscapes | Garden designers since 2011</title>
+
+  <!-- SEO: the description says who the firm is, what it does, where, since when and who started it. About 150 characters. -->
+  <meta name="description" content="Wrenfield Landscapes is a garden design and build firm in Wrenfield, Gloucestershire, started in 2011 by Nadia Brooks and Owen Pryce. Meet our team of 12.">
+
+  <!-- SEO: one address for the page that describes the firm, written without .html. -->
+  <link rel="canonical" href="https://wrenfieldlandscapes.example/about">
+
+  <!-- SEO: lets Google and AI answers show the large photo and a full text snippet. -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+
+  <!-- Sharing cards for social and messaging apps. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wrenfield Landscapes">
+  <meta property="og:title" content="About Wrenfield Landscapes | Garden designers since 2011">
+  <meta property="og:description" content="A garden design and build firm in Wrenfield, Gloucestershire, started in 2011 by Nadia Brooks and Owen Pryce. Twelve designers, landscapers and gardeners, all employed.">
+  <meta property="og:url" content="https://wrenfieldlandscapes.example/about">
+  <meta property="og:image" content="https://wrenfieldlandscapes.example/assets/img/team-hands-1536.webp">
+  <meta property="og:image:width" content="1536">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="A gardener’s cupped hands holding a young plant with its root ball of soil, ready to go into the ground">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- The browser bar takes the colour of the page behind the panels. -->
+  <meta name="theme-color" content="#E7E9DF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231F3A2C'/%3E%3Cpath d='M9 23.5C9 14.6 14.6 9 23.5 9c0 8.9-5.6 14.5-14.5 14.5z' fill='%23C8E06A'/%3E%3Cpath d='M7 25.5l11-11' fill='none' stroke='%231F3A2C' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Local: every phone number on the page is already a link, so phones are told not to guess at their own. -->
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- Speed: the photo is the largest thing on the first screen, so the browser is told to fetch it first. -->
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+        imagesrcset="assets/img/team-hands-768.avif 768w, assets/img/team-hands-1536.avif 1536w"
+        imagesizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+
+  <!-- Speed: the fonts are files of this site, so no other server is asked. The main two are fetched early. font-display: swap shows text straight away in a fallback font. -->
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/bricolage-grotesque-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/figtree-latin.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/about.css">
+
+  <!--
+    SEO: structured data. The about page is where search engines and AI assistants check who a firm
+    is: its name, when it started, who started it, where it is, how many people work there and the
+    towns it covers. The page is an AboutPage, and the thing it is about is the business, by the same
+    @id the home page uses, so every page describes one firm. The founders are people with a job
+    title who work for it. Every fact here is also written on the page.
+
+    There is no aggregateRating or review here on purpose: Google does not show stars for reviews of
+    a business on that business's own website. For a real firm, add the postcode, the map
+    coordinates (geo) and a sameAs link to the Google Business Profile, and point logo at a real file.
+  -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://wrenfieldlandscapes.example/about#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://wrenfieldlandscapes.example/" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://wrenfieldlandscapes.example/about" }
+        ]
+      },
+      {
+        "@type": "AboutPage",
+        "@id": "https://wrenfieldlandscapes.example/about#page",
+        "url": "https://wrenfieldlandscapes.example/about",
+        "name": "About Wrenfield Landscapes",
+        "description": "Who Wrenfield Landscapes is: a garden design and build firm in Wrenfield, Gloucestershire, started in 2011 by Nadia Brooks and Owen Pryce, with a team of 12.",
+        "inLanguage": "en-GB",
+        "isPartOf": { "@id": "https://wrenfieldlandscapes.example/#website" },
+        "breadcrumb": { "@id": "https://wrenfieldlandscapes.example/about#breadcrumb" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://wrenfieldlandscapes.example/assets/img/team-hands-1536.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        "mainEntity": { "@id": "https://wrenfieldlandscapes.example/#business" }
+      },
+      {
+        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+        "@id": "https://wrenfieldlandscapes.example/#business",
+        "name": "Wrenfield Landscapes",
+        "url": "https://wrenfieldlandscapes.example/",
+        "logo": "https://wrenfieldlandscapes.example/assets/img/wrenfield-landscapes-logo.png",
+        "image": "https://wrenfieldlandscapes.example/assets/img/hero-garden-1536.webp",
+        "description": "Wrenfield Landscapes is a garden design and build firm in Wrenfield, Gloucestershire, that has designed, built and looked after gardens within about 20 miles of the town since 2011.",
+        "foundingDate": "2011",
+        "founder": [
+          { "@id": "https://wrenfieldlandscapes.example/about#nadia-brooks" },
+          { "@id": "https://wrenfieldlandscapes.example/about#owen-pryce" }
+        ],
+        "numberOfEmployees": { "@type": "QuantitativeValue", "value": 12 },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "The Old Nursery, Mill Road",
+          "addressLocality": "Wrenfield",
+          "addressRegion": "Gloucestershire",
+          "addressCountry": "GB"
+        },
+        "telephone": "+44 1632 960789",
+        "email": "hello@wrenfieldlandscapes.example",
+        "areaServed": [
+          { "@type": "Place", "name": "Wrenfield" },
+          { "@type": "Place", "name": "Amberwell" },
+          { "@type": "Place", "name": "Netherstow" },
+          { "@type": "Place", "name": "Coldbrook Green" },
+          { "@type": "Place", "name": "Hayes Tilney" },
+          { "@type": "Place", "name": "Marlcombe" },
+          { "@type": "Place", "name": "Ashby Vale" },
+          { "@type": "Place", "name": "Kingsford St Mary" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://wrenfieldlandscapes.example/about#nadia-brooks",
+        "name": "Nadia Brooks",
+        "jobTitle": "Garden designer",
+        "worksFor": { "@id": "https://wrenfieldlandscapes.example/#business" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://wrenfieldlandscapes.example/about#owen-pryce",
+        "name": "Owen Pryce",
+        "jobTitle": "Landscaper",
+        "worksFor": { "@id": "https://wrenfieldlandscapes.example/#business" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://wrenfieldlandscapes.example/#website",
+        "name": "Wrenfield Landscapes",
+        "url": "https://wrenfieldlandscapes.example/",
+        "inLanguage": "en-GB",
+        "publisher": { "@id": "https://wrenfieldlandscapes.example/#business" }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to the main content</a>
+
+  <!-- Two shapes, drawn once and reused: a star for ratings and the leaf in the logo. -->
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="star" viewBox="0 0 20 20"><path d="M10 1.6l2.47 5.36 5.86.68-4.34 4 1.16 5.78L10 14.52l-5.15 2.9 1.16-5.78-4.34-4 5.86-.68z"/></symbol>
+    <symbol id="mark" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="16" style="fill: var(--mark-disc, #1F3A2C)"/>
+      <path d="M9 23.5C9 14.6 14.6 9 23.5 9c0 8.9-5.6 14.5-14.5 14.5z" style="fill: var(--mark-leaf, #C8E06A)"/>
+      <path d="M7 25.5l11-11" style="fill: none; stroke: var(--mark-disc, #1F3A2C); stroke-width: 1.7; stroke-linecap: round"/>
+    </symbol>
+  </svg>
+
+  <div class="page">
+    <!--
+      The navigation is a pill that floats at the top of the first panel. It sits before <main>
+      in the HTML, so screen readers and search engines meet it as the site header.
+    -->
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Wrenfield Landscapes home">
+        <svg class="logo__mark" width="32" height="32" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+        <span>Wrenfield Landscapes</span>
+      </a>
+
+      <!-- SEO: plain text links to the main sections of the site, in the HTML, on every page. -->
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul role="list">
+          <li><a href="garden-design.html">Services</a></li>
+          <li><a href="our-gardens.html">Our gardens</a></li>
+          <li><a href="landscape-gardeners-amberwell.html">Areas</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <!-- Local: the phone number is text and a tel: link, the same on every page. -->
+        <a class="site-header__phone" href="tel:+441632960789">01632 960 789</a>
+        <!-- This page has no form, so the button goes to the visit form on the contact page. -->
+        <a class="button button--small site-header__book" href="contact.html#visit">Book a free visit</a>
+        <!-- Without the script this link jumps to the same links in the footer. With it, it opens the menu. -->
+        <a class="menu-button" href="#footer-links" aria-controls="site-nav">Menu</a>
+      </div>
+    </header>
+
+    <main id="main" class="stack">
+      <!--
+        The first screen says who the firm is, in plain facts: the name, what it does, where, since
+        when and who started it. The heading sits in a solid card, never straight on the photo.
+      -->
+      <section class="panel hero" aria-labelledby="about-heading">
+        <!--
+          Images: real width and height on every image so nothing jumps while loading, AVIF first,
+          then WebP, and alt text that says what is in the picture. This one loads straight away
+          (fetchpriority="high"). Every image below it waits until it is near the screen.
+        -->
+        <picture class="hero__photo">
+          <source type="image/avif" srcset="assets/img/team-hands-768.avif 768w, assets/img/team-hands-1536.avif 1536w" sizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+          <source type="image/webp" srcset="assets/img/team-hands-768.webp 768w, assets/img/team-hands-1536.webp 1536w" sizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+          <img src="assets/img/team-hands-1536.webp" width="1536" height="1024" alt="A gardener’s cupped hands holding a young plant with its root ball of soil, in a cottage garden with alliums and a gravel path behind" fetchpriority="high" decoding="async">
+        </picture>
+
+        <div class="hero__cards">
+          <div class="hero__card">
+            <!-- SEO: the breadcrumb shows where the page sits in the site. It matches the BreadcrumbList data above. -->
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <ol role="list">
+                <li><a href="index.html">Home</a></li>
+                <li><span aria-current="page">About</span></li>
+              </ol>
+            </nav>
+
+            <!-- SEO: one H1, and it names the firm. -->
+            <h1 class="h1" id="about-heading">About Wrenfield Landscapes</h1>
+
+            <!--
+              SEO: who, what, where and since when, in two sentences. The first is the same sentence the
+              home page opens with and the structured data uses, so every page describes the firm the
+              same way. AI answers quote a passage like this when someone asks who a firm is.
+            -->
+            <p class="hero__lead">Wrenfield Landscapes is a garden design and build firm in Wrenfield, Gloucestershire, that has designed, built and looked after gardens within about 20 miles of the town since 2011. Nadia Brooks and Owen Pryce started it, and our team of 12 works from The Old Nursery on Mill Road.</p>
+
+            <ul class="proof" role="list">
+              <li>
+                <span class="stars" aria-hidden="true"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+                <a href="reviews.html">4.9 from 186 Google reviews</a>
+              </li>
+              <li>400+ gardens since 2011</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!--
+        SEO: the same facts as a list of labels and answers. Search engines and AI assistants read a
+        list like this most easily, and each fact can be quoted on its own. They match the data above.
+      -->
+      <section class="panel" id="facts" aria-labelledby="facts-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="facts-heading">Wrenfield Landscapes at a glance</h2>
+          <p>The facts people ask us about most, as they stand in December 2026.</p>
+        </div>
+
+        <div class="card keyfacts">
+          <dl class="facts facts--stack">
+            <div><dt>Founded</dt><dd>2011, in Wrenfield, Gloucestershire</dd></div>
+            <div><dt>Founded by</dt><dd>Nadia Brooks, garden designer, and Owen Pryce, landscaper</dd></div>
+            <div><dt>Based at</dt><dd>The Old Nursery, Mill Road, Wrenfield</dd></div>
+            <div><dt>Team</dt><dd>12 designers, landscapers and gardeners, all employed</dd></div>
+            <div><dt>What we do</dt><dd>Garden design, building, planting and maintenance</dd></div>
+            <div><dt>Area</dt><dd>Wrenfield and the towns within about 20 miles</dd></div>
+            <div><dt>Gardens built</dt><dd>More than 400 since 2011</dd></div>
+            <div><dt>Guarantee</dt><dd>5 years on hard landscaping, 12 months on plants</dd></div>
+            <div><dt>Insurance</dt><dd>£5 million public liability</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!--
+        SEO: the founders by full name, with their job, their background and their own words.
+        It shows real, experienced people behind the firm, which is what Google's guidance on
+        helpful pages asks: who is behind this? The photos show their work, not their faces.
+      -->
+      <section class="panel panel--tint" id="founders" aria-labelledby="founders-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="founders-heading">Nadia&nbsp;Brooks and Owen&nbsp;Pryce, who started the firm</h2>
+          <p>They started Wrenfield Landscapes in 2011 and still run it together. Nadia leads the design work and Owen leads the building.</p>
+        </div>
+
+        <div class="bento founders">
+          <figure class="card card--photo founders__photo founders__photo--nadia">
+            <picture>
+              <source type="image/avif" srcset="assets/img/service-design-768.avif 768w, assets/img/service-design-1536.avif 1536w" sizes="(min-width: 1100px) 40vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/service-design-768.webp 768w, assets/img/service-design-1536.webp 1536w" sizes="(min-width: 1100px) 40vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/service-design-1536.webp" width="1536" height="1024" alt="A garden designer drawing a scale plan of a garden in pencil on tracing paper, with a ruler, a cup of tea and sprigs of lavender on the table" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+
+          <article class="card card--white quote quote--lead founder founder--nadia" id="nadia-brooks" aria-labelledby="nadia-name">
+            <h3 class="founder__name" id="nadia-name">Nadia Brooks</h3>
+            <p class="founder__role">Garden designer and co-founder</p>
+            <p class="founder__bio">Nadia studied garden design and spent six years drawing gardens for a design practice in Gloucestershire before she started the firm with Owen. She leads our design work and still draws many of our gardens herself.</p>
+            <blockquote><p>I would rather draw a garden three times with you than build the wrong one once.</p></blockquote>
+          </article>
+
+          <article class="card card--white quote quote--lead founder founder--owen" id="owen-pryce" aria-labelledby="owen-name">
+            <h3 class="founder__name" id="owen-name">Owen Pryce</h3>
+            <p class="founder__role">Landscaper and co-founder</p>
+            <p class="founder__bio">Owen has built gardens since he left school, first for a landscaping firm in the Cotswolds and then on his own. He runs our two build teams and plans every job before it starts on site.</p>
+            <blockquote><p>A patio is only as good as what is under it, so that is where we spend the time.</p></blockquote>
+          </article>
+
+          <figure class="card card--photo founders__photo founders__photo--owen">
+            <picture>
+              <source type="image/avif" srcset="assets/img/service-patios-768.avif 768w, assets/img/service-patios-1536.avif 1536w" sizes="(min-width: 1100px) 40vw, (min-width: 700px) 46vw, 100vw">
+              <source type="image/webp" srcset="assets/img/service-patios-768.webp 768w, assets/img/service-patios-1536.webp 1536w" sizes="(min-width: 1100px) 40vw, (min-width: 700px) 46vw, 100vw">
+              <img src="assets/img/service-patios-1536.webp" width="1536" height="1024" alt="Gloved hands tapping a sandstone paving slab into its mortar bed with a rubber mallet, with a spirit level on the slabs already laid" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+        </div>
+      </section>
+
+      <!--
+        SEO: the history as dates and what happened, in order. "Founded in 2011 by Nadia Brooks and
+        Owen Pryce" can be checked and quoted. A general line about experience cannot.
+      -->
+      <section class="panel" id="story" aria-labelledby="story-heading">
+        <div class="bento story">
+          <div class="story__head">
+            <h2 class="h2" id="story-heading">How we got here, in five dates</h2>
+            <p>From one van and a garage in 2011 to a yard on Mill Road, a team of 12 and more than 400 gardens.</p>
+          </div>
+
+          <ol class="card timeline" role="list">
+            <li>
+              <time datetime="2011">2011</time>
+              <h3 class="h3">Nadia and Owen start the firm</h3>
+              <p>Nadia Brooks and Owen Pryce set up Wrenfield Landscapes with one van, working from Owen’s garage in the town. The first job was a terrace and two borders for a neighbour three streets away.</p>
+            </li>
+            <li>
+              <time datetime="2014">2014</time>
+              <h3 class="h3">We move to The Old Nursery</h3>
+              <p>We took on The Old Nursery on Mill Road, a plant nursery that had closed the year before, with its stone barn and greenhouse. It became our office and our yard, where we keep the stone, timber and plants for each job.</p>
+            </li>
+            <li>
+              <time datetime="2015">2015</time>
+              <h3 class="h3">Our first designer joins</h3>
+              <p>Hannah Ellis joined as the first designer we hired, so Nadia was no longer drawing every garden alone. With two designers, one of them can visit every build each week.</p>
+            </li>
+            <li>
+              <time datetime="2019">2019</time>
+              <h3 class="h3">The maintenance team starts</h3>
+              <p>Clients kept asking us to look after the gardens we had built, so Jess Carter started a maintenance team with one other gardener. There are four of them now, and they look after gardens we did not build as well.</p>
+            </li>
+            <li>
+              <time datetime="2026-03">2026</time>
+              <h3 class="h3">Our 400th garden</h3>
+              <p>In March we finished our 400th garden, a cottage garden behind a stone house in Hayes Tilney. We are 12 people now, all employed, and still at The Old Nursery.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- SEO: the whole team by role, with names for the people clients meet first. It matches the number of employees in the data above. -->
+      <section class="panel panel--tint" id="team" aria-labelledby="team-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="team-heading">The team who will look after your garden</h2>
+          <p>Designers, landscapers and gardeners. Here is who does what, and the names you will hear most often.</p>
+        </div>
+
+        <ul class="bento team" role="list">
+          <li class="card card--green team-card team-card--all">
+            <p class="team-card__total">12</p>
+            <p class="team-card__lead">people, all employed by us and all based at The Old Nursery on Mill Road.</p>
+            <p>So the people who draw your garden work beside the people who build it, and the gardeners who look after it know how it was made.</p>
+          </li>
+
+          <li class="card card--white team-card team-card--design">
+            <h3 class="team-card__role"><span class="team-card__count">2</span> designers</h3>
+            <ul class="team-card__names" role="list">
+              <li><strong>Nadia Brooks</strong> Garden designer and co-founder</li>
+              <li><strong>Hannah Ellis</strong> Garden designer, with us since 2015</li>
+            </ul>
+            <p class="team-card__note">They draw every garden we build. One of them visits each build once a week.</p>
+          </li>
+
+          <li class="card card--white team-card team-card--care">
+            <h3 class="team-card__role"><span class="team-card__count">4</span> gardeners</h3>
+            <ul class="team-card__names" role="list">
+              <li><strong>Jess Carter</strong> Head gardener, with us since 2019</li>
+              <li><strong>3 gardeners</strong> On regular maintenance visits</li>
+            </ul>
+            <p class="team-card__note">They plant our new gardens and look after gardens on regular visits, with the same faces each time.</p>
+          </li>
+
+          <li class="card card--white team-card team-card--build">
+            <div class="team-card__intro">
+              <h3 class="team-card__role"><span class="team-card__count">6</span> landscapers</h3>
+              <p class="team-card__note">Two build teams of three, led by Owen and Rhys. They lay paving, build walls, steps, fences and decks, and level and turf lawns.</p>
+            </div>
+            <ul class="team-card__names" role="list">
+              <li><strong>Owen Pryce</strong> Landscaper and co-founder</li>
+              <li><strong>Rhys Morgan</strong> Build team leader, with us since 2013</li>
+              <li><strong>4 landscapers</strong> In the two build teams</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- SEO: how the firm works, as four plain promises. Each is specific and checkable, and the same promises appear on the home page and in every quote. -->
+      <section class="panel" id="how-we-work" aria-labelledby="how-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="how-heading">How we work</h2>
+          <p>Four things we do on every garden we build, whatever its size.</p>
+        </div>
+
+        <ul class="bento promises" role="list">
+          <li class="card card--photo promise promise--visit">
+            <picture>
+              <source type="image/avif" srcset="assets/img/site-visit-768.avif 768w, assets/img/site-visit-1536.avif 1536w" sizes="(min-width: 1100px) 48vw, (min-width: 700px) 92vw, 100vw">
+              <source type="image/webp" srcset="assets/img/site-visit-768.webp 768w, assets/img/site-visit-1536.webp 1536w" sizes="(min-width: 1100px) 48vw, (min-width: 700px) 92vw, 100vw">
+              <img src="assets/img/site-visit-1536.webp" width="1536" height="1024" alt="A garden designer, seen from behind, measuring a back garden with a long tape, a clipboard under one arm, beside a red-brick house" loading="lazy" decoding="async">
+            </picture>
+            <div class="card__label">
+              <h3 class="h3">Your designer stays with your garden</h3>
+              <p>The designer who draws your garden visits at least once a week while it is built, checks the work against the drawings and answers your questions on site.</p>
+            </div>
+          </li>
+
+          <li class="card card--green promise promise--team">
+            <h3 class="h3">One team designs it and builds it</h3>
+            <p>Our own landscapers build what our own designers draw. They work from the same yard and talk every day, so nothing gets lost between the drawing and the build.</p>
+          </li>
+
+          <li class="card promise promise--quote">
+            <h3 class="h3">A fixed written quote</h3>
+            <p>One price for the whole build, line by line, before any work starts. It only changes if you change the plan.</p>
+          </li>
+
+          <li class="card promise promise--check">
+            <h3 class="h3">A free <span class="nowrap">check-up</span> six months on</h3>
+            <p>We come back six months after we finish, see how the planting has settled and put right anything that needs it.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!--
+        Local: the address of the yard as text, written exactly as on the Google Business Profile and in
+        the data above, with the photo of the place. Clients can come and see materials there.
+      -->
+      <section class="panel panel--tint" id="yard" aria-labelledby="yard-heading">
+        <div class="bento yard">
+          <figure class="card card--photo yard__photo">
+            <picture>
+              <source type="image/avif" srcset="assets/img/old-nursery-yard-768.avif 768w, assets/img/old-nursery-yard-1536.avif 1536w" sizes="(min-width: 1100px) 56vw, (min-width: 700px) 92vw, 100vw">
+              <source type="image/webp" srcset="assets/img/old-nursery-yard-768.webp 768w, assets/img/old-nursery-yard-1536.webp 1536w" sizes="(min-width: 1100px) 56vw, (min-width: 700px) 92vw, 100vw">
+              <img src="assets/img/old-nursery-yard-1536.webp" width="1536" height="1024" alt="The yard at The Old Nursery: a stone barn with its doors open, a greenhouse, pallets of sandstone, stacked oak sleepers, a wheelbarrow on the gravel and young trees in pots" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="tag tag--on-photo">The Old Nursery, Mill Road</figcaption>
+          </figure>
+
+          <div class="card card--white yard__text">
+            <h2 class="h2" id="yard-heading">Our yard on Mill Road</h2>
+            <p>The Old Nursery was a plant nursery until 2013. The stone barn is now our office and drawing room, the greenhouse holds plants waiting to go into gardens, and the yard holds the stone, timber and gravel for each job.</p>
+            <p>You are welcome to come and see the materials before you choose. Visits to the yard are by appointment, so someone is free to show you round.</p>
+            <address class="yard__address">Wrenfield Landscapes<br>The Old Nursery, Mill Road<br>Wrenfield, Gloucestershire</address>
+            <p class="actions yard__actions">
+              <a class="button" href="tel:+441632960789">Call 01632 960 789</a>
+              <a class="button button--line" href="contact.html#find">How to find us</a>
+            </p>
+          </div>
+
+          <figure class="card card--photo yard__samples">
+            <picture>
+              <source type="image/avif" srcset="assets/img/materials-samples-768.avif 768w, assets/img/materials-samples-1536.avif 1536w" sizes="(min-width: 1100px) 36vw, (min-width: 700px) 92vw, 100vw">
+              <source type="image/webp" srcset="assets/img/materials-samples-768.webp 768w, assets/img/materials-samples-1536.webp 1536w" sizes="(min-width: 1100px) 36vw, (min-width: 700px) 92vw, 100vw">
+              <img src="assets/img/materials-samples-1536.webp" width="1536" height="1024" alt="Samples of sandstone, porcelain, brick, slate and four kinds of gravel laid out on a timber table, beside a pencil plan of a garden" loading="lazy" decoding="async">
+            </picture>
+            <figcaption class="tag tag--on-photo">Samples to choose from, in the barn</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- SEO: the guarantee and the insurance in plain words, with the figures written out. People ask AI assistants exactly this before they hire a firm. -->
+      <section class="panel" id="guarantee" aria-labelledby="guarantee-heading">
+        <div class="panel__head">
+          <h2 class="h2" id="guarantee-heading">Our guarantee and insurance, in plain words</h2>
+          <p>Both are written into your quote, so you have them on paper before any work starts.</p>
+        </div>
+
+        <ul class="bento cover" role="list">
+          <li class="card cover__item cover__item--build">
+            <p class="stat__figure">5 years</p>
+            <h3 class="h3">On patios, paths, walls, steps and fences</h3>
+            <p>If anything we built moves, cracks or sinks within five years because of the way we built it, we come back and put it right at no cost to you. That covers the base under the paving, not only the stone on top.</p>
+          </li>
+          <li class="card cover__item cover__item--plants">
+            <p class="stat__figure">12 months</p>
+            <h3 class="h3">On the plants we supply</h3>
+            <p>If a plant dies in its first year, we replace it free, as long as it has been watered the way we advised when we finished.</p>
+          </li>
+          <li class="card card--green cover__item cover__item--insurance">
+            <p class="stat__figure">£5 million</p>
+            <h3 class="h3">Public liability insurance</h3>
+            <p>It covers damage to your home and injury to anyone else while we work. We send a copy of the certificate with every quote.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- SEO: the page ends with two plain links: one to book, one to the gardens. A visitor who now trusts the firm has somewhere to go next. -->
+      <section class="panel closing" aria-labelledby="closing-heading">
+        <picture class="closing__photo">
+          <source type="image/avif" srcset="assets/img/project-family-768.avif 768w, assets/img/project-family-1536.avif 1536w" sizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+          <source type="image/webp" srcset="assets/img/project-family-768.webp 768w, assets/img/project-family-1536.webp 1536w" sizes="(min-width: 700px) calc(100vw - 24px), calc(100vw - 16px)">
+          <img src="assets/img/project-family-1536.webp" width="1536" height="1024" alt="A wide lawn in low sun under old oak trees, with meadow flowers along the edge, a wooden bench and a swing at the far end" loading="lazy" decoding="async">
+        </picture>
+
+        <div class="closing__card">
+          <h2 class="h2" id="closing-heading">Start with a free visit</h2>
+          <p>Nadia or Hannah will come and walk round your garden with you, talk about how you use it and give you a rough budget before they leave. There is no charge and nothing to sign.</p>
+          <p class="actions">
+            <a class="button" href="contact.html#visit">Book a free visit</a>
+            <a class="button button--line" href="our-gardens.html">See our gardens</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Local: the name, address and phone number again as text, the same on every page, with links to every service and every town. -->
+    <footer class="panel panel--green footer" id="footer">
+      <div class="footer__top">
+        <div class="footer__firm">
+          <a class="logo footer__logo" href="index.html" aria-label="Wrenfield Landscapes home">
+            <svg class="logo__mark" width="32" height="32" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+            <span>Wrenfield Landscapes</span>
+          </a>
+          <p class="footer__about">Garden design and landscaping in Wrenfield, Gloucestershire, since 2011.</p>
+          <address>The Old Nursery, Mill Road<br>Wrenfield, Gloucestershire</address>
+          <p><a class="footer__phone" href="tel:+441632960789">01632 960 789</a></p>
+          <p><a href="mailto:hello@wrenfieldlandscapes.example">hello@wrenfieldlandscapes.example</a></p>
+          <p class="footer__hours">Monday to Friday, 8am to 5.30pm. Saturday, 9am to 1pm.</p>
+        </div>
+
+        <div class="footer__links" id="footer-links">
+          <nav aria-label="Garden services">
+            <h2>Garden services</h2>
+            <ul role="list">
+              <li><a href="garden-design.html">Garden design</a></li>
+              <li><a href="patios-and-paving.html">Patios and paving</a></li>
+              <li><a href="planting.html">Planting</a></li>
+              <li><a href="lawns-and-turf.html">Lawns and turf</a></li>
+              <li><a href="fencing-and-decking.html">Fencing and decking</a></li>
+              <li><a href="garden-maintenance.html">Garden maintenance</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Areas we cover">
+            <h2>Areas we cover</h2>
+            <ul role="list">
+              <li><a href="landscape-gardeners-amberwell.html">Landscape gardeners in Amberwell</a></li>
+              <li><a href="landscape-gardeners-netherstow.html">Landscape gardeners in Netherstow</a></li>
+              <li><a href="landscape-gardeners-coldbrook-green.html">Landscape gardeners in Coldbrook Green</a></li>
+              <li><a href="landscape-gardeners-hayes-tilney.html">Landscape gardeners in Hayes Tilney</a></li>
+              <li><a href="landscape-gardeners-marlcombe.html">Landscape gardeners in Marlcombe</a></li>
+              <li><a href="landscape-gardeners-ashby-vale.html">Landscape gardeners in Ashby Vale</a></li>
+              <li><a href="landscape-gardeners-kingsford-st-mary.html">Landscape gardeners in Kingsford St Mary</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer__legal">
+        <p>© 2026 Wrenfield Landscapes. Garden designers and landscapers in Wrenfield, Gloucestershire.</p>
+        <ul role="list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Local: on a phone, calling and booking a visit stay one tap away at the bottom of the screen. -->
+  <div class="callbar sticky-buy">
+    <a class="button button--paper" href="tel:+441632960789">Call <span class="visually-hidden">01632 960 789</span></a>
+    <a class="button" href="contact.html#visit">Book a visit</a>
+  </div>
+
+  <!-- Speed: one small script, loaded after the page has been read. The page works without it. -->
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

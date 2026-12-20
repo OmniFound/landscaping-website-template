@@ -1,0 +1,312 @@
+/* ==========================================================================
+   Service page (garden design). Loads after site.css, and holds only what
+   this page needs: where each card sits in each bento grid, at each width.
+
+   1. First screen   2. What a design includes   3. Prices   4. How it runs
+   5. Designs we have built   6. Who designs it   7. Questions   8. Where
+   9. Other services   10. Book a visit   11. Middle screens   12. Phones
+   ========================================================================== */
+
+/* 1. First screen --------------------------------------------------------- */
+
+/* The photo panel fills the first screen, as on the home page. The plan and the hand drawing it stay in view on the right. */
+.hero { min-height: clamp(36rem, calc(100svh - var(--inset) * 2), 60rem); }
+.hero__photo img { object-position: 66% 38%; }
+.hero__card { width: min(46rem, 57%); gap: 1.05rem; }
+.hero__card .breadcrumb { margin-bottom: 0.1rem; }
+
+/* The second card on the photo: what a design costs, in deep green. */
+.hero__price { flex: 0 1 20rem; gap: 0.45rem; padding: 1.4rem 1.5rem 1.5rem; }
+.hero__price-figure {
+  font-family: var(--font-head); font-weight: 700;
+  font-size: clamp(2rem, 1.6rem + 1.2vw, 2.7rem); line-height: 1; letter-spacing: -0.03em;
+  color: var(--leaf);
+}
+.hero__price p:not(.hero__price-figure) { font-size: 0.96rem; line-height: 1.5; color: var(--on-green-soft); }
+
+/* 2. What a design includes ----------------------------------------------- */
+
+/*
+  Six parts of a design in six different cards: the first visit as a large photo,
+  two plain cards, a green card with a small drawn plan, a plain card and a wide photo.
+*/
+.includes { grid-template-rows: minmax(14.5rem, auto) minmax(14.5rem, auto) minmax(19rem, auto); }
+.include--visit    { grid-column: 1 / 7;  grid-row: 1 / 3; align-items: flex-end; }
+.include--survey   { grid-column: 7 / 10; grid-row: 1; }
+.include--options  { grid-column: 10 / 13; grid-row: 1; }
+.include--drawings { grid-column: 7 / 13; grid-row: 2; }
+.include--planting { grid-column: 1 / 5;  grid-row: 3; }
+.include--quote    { grid-column: 5 / 13; grid-row: 3; }
+
+.include { gap: 0.55rem; }
+.include > p, .include .card__label p:not(.tag) { color: var(--ink-soft); }
+.include .card__label .tag { margin-top: 0.75rem; }
+.card__label .tag:not(.tag--green) { background: var(--tint); }
+.include--visit img { object-position: 30% 40%; }
+.include--quote img { object-position: 50% 52%; }
+
+/* A few lines of a real plant list, so "plant list" means something you can picture. */
+.plantlist { margin-top: auto; padding-top: 1rem; }
+.plantlist__title { margin-bottom: 0.45rem; font-size: 0.88rem; font-weight: 600; color: var(--ink-soft); }
+.plantlist li { display: flex; align-items: baseline; gap: 0.75rem; padding: 0.4rem 0; border-top: 1px dashed rgba(24, 34, 27, 0.22); font-style: italic; }
+.plantlist__count { flex: none; min-width: 1.6rem; font-style: normal; font-weight: 700; color: var(--green); }
+
+/* The green card: the words on the left, a small plan drawn in leaf green on the right. */
+.include--drawings { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 1.5rem; }
+.include__text { display: flex; flex-direction: column; gap: 0.55rem; }
+.include__text p:not(.tag) { color: var(--on-green-soft); }
+.include__text .tag { margin-top: 0.6rem; }
+.plan { justify-self: end; width: 100%; max-width: 17rem; height: auto; }
+.plan * { fill: none; stroke: var(--leaf); stroke-width: 1.4; stroke-linecap: round; }
+.plan__edge { stroke: var(--on-green-soft); stroke-dasharray: 5 4; }
+.plan__lawn { fill: rgba(200, 224, 106, 0.14); }
+.plan__terrace { fill: rgba(250, 250, 245, 0.06); }
+.plan__line, .plan__shrub { stroke-opacity: 0.7; stroke-width: 1.1; }
+.plan .plan__dot { fill: var(--leaf); stroke: none; }
+
+/* 3. Prices --------------------------------------------------------------- */
+
+/* The answer in words and the credit on the first row, the table and what changes the price on the second. */
+.prices__text { grid-column: 1 / 8; grid-row: 1; display: flex; flex-direction: column; gap: 1rem; padding: 0.3rem clamp(0rem, 3vw, 3rem) 0.9rem 0; }
+.prices__text > p { max-width: var(--measure); }
+.prices__text > p:not(.lead) { color: var(--ink-soft); }
+.prices__text a { color: var(--ink); font-weight: 600; }
+.prices__credit { grid-column: 8 / 13; grid-row: 1; align-self: start; gap: 0.6rem; }
+.prices__credit-title { font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; color: var(--leaf); }
+.prices__credit p:not(.prices__credit-title) { color: var(--on-green-soft); }
+.prices__table { grid-column: 1 / 9; grid-row: 2; gap: 1rem; }
+.prices__changes { grid-column: 9 / 13; grid-row: 2; gap: 0.9rem; }
+
+.prices__table .table caption { font-family: var(--font-head); font-size: 1.15rem; letter-spacing: -0.01em; }
+/* Each size of garden with an example under it, and the price on the right. Two columns, so it fits a phone. */
+.prices__table .table tbody th { padding-block: 0.9rem; }
+.table__size { display: block; font-weight: 600; }
+.table__eg { display: block; margin-top: 0.15rem; font-weight: 400; color: var(--ink-soft); }
+.prices__table .table td { padding-block: 0.9rem; }
+.prices__table .table th:last-child, .prices__table .table td:last-child { padding-right: 0; text-align: right; }
+.prices__table .table .table__price { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.prices__table .table tbody tr:last-child > * { border-bottom: 0; }
+.prices__note { max-width: 46rem; font-size: 0.95rem; color: var(--ink-soft); }
+
+.changes { display: grid; }
+.changes li { padding: 0.75rem 0; border-top: 1px solid var(--line); color: var(--ink-soft); }
+.changes li:first-child { border-top: 0; padding-top: 0.2rem; }
+.changes strong { font-weight: 600; color: var(--ink); }
+.prices__pay { margin-top: auto; padding: 0.9rem 1.1rem; border-radius: var(--r-inner); background: var(--tint); font-weight: 500; }
+
+/* 4. How a design project runs -------------------------------------------- */
+
+/* The intro on the left, the five steps running down a card on the right with the line joining the numbers. */
+.how__intro { grid-column: 1 / 6; display: flex; flex-direction: column; gap: 1rem; padding-right: clamp(0rem, 3vw, 3rem); }
+.how__intro > p { max-width: 30em; color: var(--ink-soft); }
+.how__time { flex: 1; justify-content: space-between; gap: 1.5rem; margin-top: 0.6rem; }
+.how__figure { font-family: var(--font-head); font-weight: 700; font-size: clamp(2.2rem, 1.8rem + 1.4vw, 3.1rem); line-height: 1; letter-spacing: -0.035em; }
+.how__time p:not(.how__figure) { max-width: 22em; color: var(--ink-soft); }
+.how__start { gap: 1rem; align-items: flex-start; background: none; border: 1.5px solid var(--line); }
+.how__start a:not(.button) { font-weight: 600; white-space: nowrap; }
+.design-steps { grid-column: 6 / 13; }
+
+.design-steps { --steps: 1; row-gap: 0; }
+.design-steps > li {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0.35rem 1.5rem;
+  padding: 0.6rem 0 2rem 4.1rem;
+}
+.design-steps > li:last-child { padding-bottom: 0.2rem; }
+.design-steps > li::before { position: absolute; top: 0; left: 0; margin: 0; }
+.design-steps > li::after { top: 2.75rem; bottom: 0; left: calc(1.375rem - 0.75px); right: auto; width: 1.5px; height: auto; }
+.design-steps > li > * { grid-column: 1; }
+.design-steps > li > p:not(.tag) { max-width: 36em; margin-bottom: 0; }
+.design-steps .tag { grid-column: 2; grid-row: 1; justify-self: start; margin-top: 0; }
+
+/* 5. Designs we have built ------------------------------------------------ */
+
+/* One garden large with its label on the photo. The other three run down beside it, photo and words side by side. */
+.built__lead { grid-column: 1 / 7; grid-row: 1 / 4; min-height: 34rem; }
+.built__lead .card__label { max-width: 27rem; }
+.built__lead .card__label p:not(.built__when) { color: var(--ink-soft); }
+.built__lead .tags { padding-top: 0.45rem; }
+.built__item { grid-column: 7 / 13; display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); padding: var(--card-inset); }
+.built__item .card__photo { min-height: 9.5rem; }
+.built__item .card__body { justify-content: center; padding: 0.8rem 0.9rem 0.8rem 1.2rem; }
+.built__item .card__body > p:not(.built__when) { color: var(--ink-soft); }
+.built__when { font-size: 0.92rem; color: var(--ink-soft); }
+
+/* 6. Who designs your garden ---------------------------------------------- */
+
+/* The designer in words on the panel, the review that names her in a card beside her. */
+.designer { grid-column: 1 / 6; display: flex; flex-direction: column; gap: 1.2rem; padding: 0.3rem clamp(0rem, 3vw, 3rem) 0.3rem 0; }
+.designer > p { max-width: 32em; color: var(--ink-soft); }
+.designer__who { display: flex; align-items: center; gap: 0.9rem; }
+.designer__who p { display: grid; line-height: 1.3; }
+.designer__mark {
+  flex: none; display: grid; place-items: center; width: 3.4rem; height: 3.4rem;
+  border-radius: 50%; background: var(--green); color: var(--leaf);
+  font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; letter-spacing: 0.02em;
+}
+.designer__name { font-family: var(--font-head); font-size: 1.25rem; font-weight: 650; letter-spacing: -0.01em; }
+.designer__role { color: var(--ink-soft); }
+.designer__more { margin-top: auto; padding-top: 0.4rem; }
+
+.review { grid-column: 6 / 13; gap: 1.4rem; }
+.review blockquote p { max-width: 30em; }
+.review__foot { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; margin-top: auto; }
+.review__foot .quote__who { margin-top: 0; }
+.review__score { max-width: 19rem; font-size: 0.95rem; line-height: 1.45; color: var(--ink-soft); }
+.review__score a { color: var(--ink); font-weight: 600; }
+
+/* 7. Questions ------------------------------------------------------------ */
+
+/* Two columns of questions, so one opening never pushes the other column about. */
+.faq { align-items: start; }
+.faq__col { grid-column: span 6; display: grid; gap: 8px; }
+#questions .panel__head a { color: var(--ink); font-weight: 600; white-space: nowrap; }
+
+/* 8. Where we design ------------------------------------------------------ */
+
+.where { align-items: center; }
+.where__text { grid-column: 1 / 6; display: flex; flex-direction: column; gap: 1rem; padding-right: clamp(0rem, 3vw, 3rem); }
+.where__text p { max-width: 34rem; color: var(--ink-soft); }
+.where__towns { grid-column: 6 / 13; }
+
+/* 9. Other services ------------------------------------------------------- */
+
+/* The other five services as one list in a card: a small photo, the name and a line, the price at the end. */
+.others__text { grid-column: 1 / 5; display: flex; flex-direction: column; gap: 1rem; padding: 0.3rem clamp(0rem, 2vw, 2rem) 0 0; }
+.others__text p { max-width: 26rem; color: var(--ink-soft); }
+.others__list { grid-column: 5 / 13; padding-block: 0.4rem; }
+.other {
+  position: relative;
+  display: grid; grid-template-columns: 6rem minmax(0, 1fr) minmax(7rem, auto); align-items: center; gap: 1.3rem;
+  padding: 0.85rem 0; border-top: 1px solid var(--line);
+}
+.other:first-child { border-top: 0; }
+.other__photo { width: 6rem; aspect-ratio: 1; overflow: hidden; border-radius: var(--r-inner); background: var(--photo); }
+.other__photo img { width: 100%; height: 100%; object-fit: cover; }
+.other__text { display: grid; gap: 0.2rem; }
+.other__text p { color: var(--ink-soft); }
+.other__price { max-width: 11rem; text-align: right; line-height: 1.35; }
+/* The whole row is one link. */
+.other__link { text-decoration: none; }
+.other__link::after { content: ""; position: absolute; inset: 0; z-index: 2; }
+.other:hover .other__link { text-decoration: underline; text-decoration-thickness: 2px; }
+.other__link:focus-visible { outline: none; }
+.other:focus-within { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: var(--r-inner); }
+
+/* 10. Book a visit -------------------------------------------------------- */
+
+/* The same layout as the home page: the words and the contact details on the green, the form in a warm white card. */
+.visit__text { grid-column: 1 / 6; display: flex; flex-direction: column; gap: 1.1rem; padding-right: clamp(0rem, 3vw, 3.5rem); }
+.visit__lead { max-width: 34em; color: var(--on-green-soft); }
+.visit .contact { margin-top: auto; padding-top: 1.2rem; }
+.visit__form { grid-column: 6 / 13; align-self: start; display: grid; }
+
+/* 11. Middle screens ------------------------------------------------------ */
+
+@media (max-width: 1099px) {
+  .hero__card { width: min(42rem, 62%); }
+
+  .bento { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+
+  .includes { grid-template-rows: none; }
+  .include--visit    { grid-column: 1 / -1; grid-row: 1; min-height: 25rem; }
+  .include--survey   { grid-column: 1 / 4;  grid-row: 2; }
+  .include--options  { grid-column: 4 / 7;  grid-row: 2; }
+  .include--drawings { grid-column: 1 / -1; grid-row: 3; }
+  .include--planting { grid-column: 1 / 4;  grid-row: 4; }
+  .include--quote    { grid-column: 4 / 7;  grid-row: 4; min-height: 19rem; }
+  .include--quote .card__label { max-width: none; }
+
+  .prices__text    { grid-column: 1 / -1; grid-row: 1; padding-right: 0; }
+  .prices__table   { grid-column: 1 / -1; grid-row: 2; }
+  .prices__credit  { grid-column: 1 / 4;  grid-row: 3; }
+  .prices__changes { grid-column: 4 / 7;  grid-row: 3; }
+
+  .how__intro { grid-column: 1 / -1; padding-right: 0; }
+  .how__time { flex: none; gap: 0.6rem; }
+  .how__start { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+  .design-steps { grid-column: 1 / -1; }
+
+  .built__lead { grid-column: 1 / -1; grid-row: 1; min-height: 28rem; }
+  .built__item { grid-column: span 2; grid-row: 2; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .built__item .card__photo { min-height: 0; aspect-ratio: 4 / 3; }
+  .built__item .card__body { justify-content: flex-start; padding: 1rem 0.6rem 0.5rem; }
+
+  .designer { grid-column: 1 / -1; padding-right: 0; }
+  .review   { grid-column: 1 / -1; }
+
+  .faq__col { grid-column: 1 / -1; }
+
+  .where__text, .where__towns { grid-column: 1 / -1; padding-right: 0; }
+
+  .others__text { grid-column: 1 / -1; padding-right: 0; }
+  .others__list { grid-column: 1 / -1; }
+
+  .visit__text { grid-column: 1 / -1; padding-right: 0; }
+  .visit .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 2.5rem; }
+  .visit .contact .hours { grid-column: 2; grid-row: 1 / 4; align-self: start; margin-top: 0; }
+  .visit__form { grid-column: 1 / -1; }
+}
+
+@media (max-width: 899px) {
+  .hero__cards { flex-direction: column; align-items: flex-start; }
+  .hero__card { width: min(40rem, 100%); }
+  .hero__price { flex: none; width: min(24rem, 100%); }
+
+  .include--drawings { grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr); }
+
+  /* On a narrow screen the form comes straight after the opening line, and the contact details follow it. */
+  .visit__text { display: contents; }
+  .visit__text > * { grid-column: 1 / -1; }
+  .visit__form { order: 1; margin-block: 0.6rem; }
+  .visit .contact { display: block; order: 2; margin-top: 0; padding-top: 0.6rem; }
+  .visit .contact .hours { margin-top: 1.6rem; }
+}
+
+/* 12. Phones -------------------------------------------------------------- */
+
+/*
+  On a phone the first panel turns warm white, as on the home page: the photo becomes a card at the
+  top with the navigation pill on it, and the heading card rides up over its bottom edge.
+*/
+@media (max-width: 699px) {
+  .hero { display: block; min-height: 0; background: var(--paper); }
+  .hero__photo { position: relative; z-index: auto; height: clamp(12rem, 34svh - 2rem, 17rem); overflow: hidden; border-radius: 0 0 var(--r-card) var(--r-card); }
+  .hero__photo img { object-position: 62% 40%; }
+  .hero__cards { position: relative; align-items: stretch; gap: var(--inset); margin-top: -3.25rem; padding: 0 var(--inset) var(--inset); }
+  .hero__card { width: auto; gap: 0.95rem; padding: 1.2rem 1.2rem 1.35rem; }
+  .hero__lead { font-size: 1.02em; }
+  .hero__card .actions .button { flex: 1 1 auto; padding-inline: 1rem; }
+  .proof { flex-direction: column; align-items: flex-start; gap: 0.55rem; }
+  .proof li + li { padding-left: 0; border-left: 0; }
+  .hero__price { width: auto; }
+
+  /* Every bento turns into one column, in the order of the HTML. */
+  .bento { grid-template-columns: minmax(0, 1fr); }
+  .bento > * { grid-column: 1 / -1; grid-row: auto; }
+
+  .include--visit { min-height: 23rem; align-items: stretch; }
+  .include--visit .card__label { max-width: none; }
+  .include--quote { min-height: 22rem; }
+  .include--quote .card__label { max-width: none; }
+  .include--drawings { grid-template-columns: minmax(0, 1fr); }
+  .plan { justify-self: start; max-width: 15rem; }
+
+  .prices__table { padding-inline: 1.1rem; }
+
+  /* The step's time sits under its words on a phone. */
+  .design-steps > li { grid-template-columns: minmax(0, 1fr); padding-left: 3.9rem; }
+  .design-steps .tag { grid-column: 1; grid-row: auto; margin-top: 0.4rem; }
+
+  .built__lead { min-height: 30rem; }
+  .built__lead .card__label { max-width: none; }
+
+  .review__foot { flex-direction: column; align-items: flex-start; }
+
+  .others__list { padding-inline: 1rem; }
+  .other { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 0.35rem 1rem; align-items: start; }
+  .other__photo { width: 4.5rem; grid-row: 1 / 3; }
+  .other__price { grid-column: 2; max-width: none; text-align: left; }
+
+  /* site.css takes the gap out of every footer list on a phone, which runs the legal links together. This puts it back. */
+  .footer__legal ul { gap: 0.2rem 1.3rem; }
+}
